@@ -1,0 +1,365 @@
+bar,metric,family,side,value
+current,cap_gw,Battery,public,68.23001039744545
+current,cap_gw,Biomass,public,2.393063
+current,cap_gw,Coal,public,157.33602100000002
+current,cap_gw,Distributed gen,public,47.88598024686497
+current,cap_gw,Geothermal,public,0.823817
+current,cap_gw,Hydro,public,71.31576091643582
+current,cap_gw,Natural gas,public,464.5052933387027
+current,cap_gw,Nuclear,public,99.2787538629938
+current,cap_gw,Solar,public,164.98862553225536
+current,cap_gw,Wind,public,194.7020990248621
+current,gen_twh,Battery,public,31.919709452514812
+current,gen_twh,Biomass,public,20.207096204498523
+current,gen_twh,Coal,public,963.741777335399
+current,gen_twh,Distributed gen,public,93.76488850881651
+current,gen_twh,Geothermal,public,7.196676491528446
+current,gen_twh,Hydro,public,248.12959440555903
+current,gen_twh,Natural gas,public,1153.823830925664
+current,gen_twh,Nuclear,public,853.7332183269104
+current,gen_twh,Solar,public,363.66240447402237
+current,gen_twh,Wind,public,575.9714456883836
+no_servers,cap_gw,Battery,public,110.6341071384006
+no_servers,cap_gw,Biomass,public,2.393063
+no_servers,cap_gw,Coal,public,157.33602100000002
+no_servers,cap_gw,Distributed gen,public,103.28182144785909
+no_servers,cap_gw,Geothermal,public,0.823817
+no_servers,cap_gw,Hydro,public,71.80410867493362
+no_servers,cap_gw,Natural gas,public,464.5572583218534
+no_servers,cap_gw,Nuclear,public,99.28383247331453
+no_servers,cap_gw,Solar,public,412.9519752245349
+no_servers,cap_gw,Wind,public,420.01254000516644
+no_servers,gen_twh,Battery,public,180.76061297588427
+no_servers,gen_twh,Biomass,public,20.17481273294953
+no_servers,gen_twh,Coal,public,1154.3435192211266
+no_servers,gen_twh,Distributed gen,public,197.65409988828938
+no_servers,gen_twh,Geothermal,public,7.191267147907238
+no_servers,gen_twh,Hydro,public,250.0779534572028
+no_servers,gen_twh,Natural gas,public,1092.4149240555812
+no_servers,gen_twh,Nuclear,public,864.5173897430013
+no_servers,gen_twh,Solar,public,938.7722394434081
+no_servers,gen_twh,Wind,public,1494.4852409507628
+unregulated,cap_gw,Battery,public,130.6466135360679
+unregulated,cap_gw,Biomass,public,2.393063
+unregulated,cap_gw,Coal,public,157.33602100000002
+unregulated,cap_gw,Distributed gen,public,103.28040356555772
+unregulated,cap_gw,Geothermal,public,5.428174157371867
+unregulated,cap_gw,Hydro,public,71.64258623675694
+unregulated,cap_gw,Natural gas,public,475.9658304982109
+unregulated,cap_gw,Nuclear,public,99.3048111953877
+unregulated,cap_gw,Solar,public,506.52670780058935
+unregulated,cap_gw,Wind,public,471.0320739464166
+unregulated,gen_twh,Battery,public,228.12534274826137
+unregulated,gen_twh,Biomass,public,20.13511208973435
+unregulated,gen_twh,Coal,public,1153.9777773943879
+unregulated,gen_twh,Distributed gen,public,197.4168836901563
+unregulated,gen_twh,Geothermal,public,47.287499020227635
+unregulated,gen_twh,Hydro,public,249.77141863644928
+unregulated,gen_twh,Natural gas,public,1345.8273990468235
+unregulated,gen_twh,Nuclear,public,865.3760225218435
+unregulated,gen_twh,Solar,public,1144.9981324651412
+unregulated,gen_twh,Wind,public,1698.744526421817
+gas_cc,cap_gw,Battery,public,104.16909935906018
+gas_cc,cap_gw,Battery,server,0.46965794818478146
+gas_cc,cap_gw,Biomass,public,2.393063
+gas_cc,cap_gw,Coal,public,157.33602100000002
+gas_cc,cap_gw,Distributed gen,public,103.28070825155534
+gas_cc,cap_gw,Geothermal,public,4.096221804455867
+gas_cc,cap_gw,Hydro,public,71.85759707085164
+gas_cc,cap_gw,Natural gas,public,464.766153459547
+gas_cc,cap_gw,Natural gas,server,78.64906099432676
+gas_cc,cap_gw,Nuclear,public,99.29515177302717
+gas_cc,cap_gw,Solar,public,434.99514324532345
+gas_cc,cap_gw,Wind,public,428.6508957673025
+gas_cc,gen_twh,Battery,public,193.80922046319802
+gas_cc,gen_twh,Battery,server,0.8264465762160912
+gas_cc,gen_twh,Biomass,public,19.657061157958506
+gas_cc,gen_twh,Coal,public,1121.8574216140744
+gas_cc,gen_twh,Distributed gen,public,197.49616499160356
+gas_cc,gen_twh,Geothermal,public,35.69647807463061
+gas_cc,gen_twh,Hydro,public,249.9043006757431
+gas_cc,gen_twh,Natural gas,public,1027.3446135538213
+gas_cc,gen_twh,Natural gas,server,686.6767635926955
+gas_cc,gen_twh,Nuclear,public,863.1558260089622
+gas_cc,gen_twh,Solar,public,983.5934596546786
+gas_cc,gen_twh,Wind,public,1528.852862440374
+fixconv_20,cap_gw,Battery,public,119.74816145879343
+fixconv_20,cap_gw,Battery,server,25.241611676399458
+fixconv_20,cap_gw,Biomass,public,2.393063
+fixconv_20,cap_gw,Coal,public,157.33602100000002
+fixconv_20,cap_gw,Distributed gen,public,103.28186446446209
+fixconv_20,cap_gw,Geothermal,public,4.814184185995391
+fixconv_20,cap_gw,Geothermal,server,1.7445698619919545
+fixconv_20,cap_gw,Hydro,public,71.54059732684793
+fixconv_20,cap_gw,Natural gas,public,474.3638348007263
+fixconv_20,cap_gw,Nuclear,public,99.28190285922472
+fixconv_20,cap_gw,Solar,public,462.1594138597631
+fixconv_20,cap_gw,Solar,server,57.10193758719416
+fixconv_20,cap_gw,Wind,public,448.0280346890735
+fixconv_20,cap_gw,Wind,server,15.71422315024869
+fixconv_20,gen_twh,Battery,public,203.3582631009864
+fixconv_20,gen_twh,Battery,server,53.09862364569222
+fixconv_20,gen_twh,Biomass,public,20.246024292667133
+fixconv_20,gen_twh,Coal,public,1160.9141981386047
+fixconv_20,gen_twh,Distributed gen,public,197.50762114873635
+fixconv_20,gen_twh,Geothermal,public,42.019752835272065
+fixconv_20,gen_twh,Geothermal,server,15.2276827588045
+fixconv_20,gen_twh,Hydro,public,249.601097431475
+fixconv_20,gen_twh,Natural gas,public,1329.816397689931
+fixconv_20,gen_twh,Nuclear,public,865.1851120197201
+fixconv_20,gen_twh,Solar,public,1047.0732112816754
+fixconv_20,gen_twh,Solar,server,125.06485115770136
+fixconv_20,gen_twh,Wind,public,1611.682096731551
+fixconv_20,gen_twh,Wind,server,61.60420391256936
+fixconv_40,cap_gw,Battery,public,112.77406320314978
+fixconv_40,cap_gw,Battery,server,51.324648578230594
+fixconv_40,cap_gw,Biomass,public,2.393063
+fixconv_40,cap_gw,Coal,public,157.33602100000002
+fixconv_40,cap_gw,Distributed gen,public,103.2818380818972
+fixconv_40,cap_gw,Geothermal,public,4.279340114443238
+fixconv_40,cap_gw,Geothermal,server,3.5842051029460227
+fixconv_40,cap_gw,Hydro,public,71.53489595348033
+fixconv_40,cap_gw,Natural gas,public,471.2729876662493
+fixconv_40,cap_gw,Nuclear,public,99.28270415115723
+fixconv_40,cap_gw,Solar,public,425.0501387879905
+fixconv_40,cap_gw,Solar,server,116.6847406736607
+fixconv_40,cap_gw,Wind,public,427.6236954105916
+fixconv_40,cap_gw,Wind,server,29.448083555841933
+fixconv_40,gen_twh,Battery,public,184.7436694836082
+fixconv_40,gen_twh,Battery,server,104.5438075959032
+fixconv_40,gen_twh,Biomass,public,20.25751288263819
+fixconv_40,gen_twh,Coal,public,1165.929878867294
+fixconv_40,gen_twh,Distributed gen,public,197.58061466215727
+fixconv_40,gen_twh,Geothermal,public,37.34938336194308
+fixconv_40,gen_twh,Geothermal,server,31.298289717990194
+fixconv_40,gen_twh,Hydro,public,249.64548623237636
+fixconv_40,gen_twh,Natural gas,public,1291.5536560242697
+fixconv_40,gen_twh,Nuclear,public,864.905730666335
+fixconv_40,gen_twh,Solar,public,965.1310210529533
+fixconv_40,gen_twh,Solar,server,255.7564988613144
+fixconv_40,gen_twh,Wind,public,1535.956611709187
+fixconv_40,gen_twh,Wind,server,115.83006875480449
+fixconv_60,cap_gw,Battery,public,106.9525329017852
+fixconv_60,cap_gw,Battery,server,77.57850853939742
+fixconv_60,cap_gw,Biomass,public,2.393063
+fixconv_60,cap_gw,Coal,public,157.33602100000002
+fixconv_60,cap_gw,Distributed gen,public,103.28186683051352
+fixconv_60,cap_gw,Geothermal,public,3.9018157723452522
+fixconv_60,cap_gw,Geothermal,server,4.4610255197769515
+fixconv_60,cap_gw,Hydro,public,71.5345450037616
+fixconv_60,cap_gw,Natural gas,public,467.62720733879496
+fixconv_60,cap_gw,Nuclear,public,99.28284976071147
+fixconv_60,cap_gw,Solar,public,388.0993484124953
+fixconv_60,cap_gw,Solar,server,174.35019917259487
+fixconv_60,cap_gw,Wind,public,413.34523453695726
+fixconv_60,cap_gw,Wind,server,46.66583243225213
+fixconv_60,gen_twh,Battery,public,171.86321912462518
+fixconv_60,gen_twh,Battery,server,149.55011593240255
+fixconv_60,gen_twh,Biomass,public,20.234789712012432
+fixconv_60,gen_twh,Coal,public,1169.5440237193093
+fixconv_60,gen_twh,Distributed gen,public,197.60148375577555
+fixconv_60,gen_twh,Geothermal,public,34.05796500803173
+fixconv_60,gen_twh,Geothermal,server,38.95278370826118
+fixconv_60,gen_twh,Hydro,public,249.79676695480785
+fixconv_60,gen_twh,Natural gas,public,1231.2687816953633
+fixconv_60,gen_twh,Nuclear,public,864.932118095682
+fixconv_60,gen_twh,Solar,public,883.9347883466414
+fixconv_60,gen_twh,Solar,server,382.9727933377586
+fixconv_60,gen_twh,Wind,public,1477.9593181266866
+fixconv_60,gen_twh,Wind,server,183.93882076589972
+fixconv_80,cap_gw,Battery,public,101.6357112280117
+fixconv_80,cap_gw,Battery,server,104.48225768830683
+fixconv_80,cap_gw,Biomass,public,2.393063
+fixconv_80,cap_gw,Coal,public,157.33602100000002
+fixconv_80,cap_gw,Distributed gen,public,103.28178126813489
+fixconv_80,cap_gw,Geothermal,public,3.4664502551077185
+fixconv_80,cap_gw,Geothermal,server,4.845861204902993
+fixconv_80,cap_gw,Hydro,public,71.5402413937262
+fixconv_80,cap_gw,Natural gas,public,465.1633339067122
+fixconv_80,cap_gw,Nuclear,public,99.28445057270544
+fixconv_80,cap_gw,Solar,public,362.053373293066
+fixconv_80,cap_gw,Solar,server,234.7877083962629
+fixconv_80,cap_gw,Wind,public,393.7482378808583
+fixconv_80,cap_gw,Wind,server,63.97837781612101
+fixconv_80,gen_twh,Battery,public,163.16272094977484
+fixconv_80,gen_twh,Battery,server,201.4301069447772
+fixconv_80,gen_twh,Biomass,public,20.096306201660752
+fixconv_80,gen_twh,Coal,public,1170.991660875931
+fixconv_80,gen_twh,Distributed gen,public,197.615858872119
+fixconv_80,gen_twh,Geothermal,public,30.254445902541985
+fixconv_80,gen_twh,Geothermal,server,42.30549480839169
+fixconv_80,gen_twh,Hydro,public,249.9235214953098
+fixconv_80,gen_twh,Natural gas,public,1169.2818514598616
+fixconv_80,gen_twh,Nuclear,public,865.0606241742777
+fixconv_80,gen_twh,Solar,public,825.9029052335678
+fixconv_80,gen_twh,Solar,server,516.7800301074657
+fixconv_80,gen_twh,Wind,public,1398.9235079901728
+fixconv_80,gen_twh,Wind,server,252.679980861509
+fixconv_100,cap_gw,Battery,public,102.27045331416278
+fixconv_100,cap_gw,Battery,server,132.1647878601077
+fixconv_100,cap_gw,Biomass,public,2.393063
+fixconv_100,cap_gw,Coal,public,157.33602100000002
+fixconv_100,cap_gw,Distributed gen,public,103.2809604488348
+fixconv_100,cap_gw,Geothermal,public,3.193221135783613
+fixconv_100,cap_gw,Geothermal,server,5.051181861006855
+fixconv_100,cap_gw,Hydro,public,71.60873379729114
+fixconv_100,cap_gw,Natural gas,public,464.8698668176144
+fixconv_100,cap_gw,Nuclear,public,99.30143974527418
+fixconv_100,cap_gw,Solar,public,345.2239856322072
+fixconv_100,cap_gw,Solar,server,296.19645143320054
+fixconv_100,cap_gw,Wind,public,372.03485140050356
+fixconv_100,cap_gw,Wind,server,80.47650079090036
+fixconv_100,gen_twh,Battery,public,158.66542262398008
+fixconv_100,gen_twh,Battery,server,257.59807086208735
+fixconv_100,gen_twh,Biomass,public,19.79872318794879
+fixconv_100,gen_twh,Coal,public,1168.4780026545925
+fixconv_100,gen_twh,Distributed gen,public,197.57157670480623
+fixconv_100,gen_twh,Geothermal,public,27.8348666537234
+fixconv_100,gen_twh,Geothermal,server,44.047249041374386
+fixconv_100,gen_twh,Hydro,public,249.94948203364797
+fixconv_100,gen_twh,Natural gas,public,1111.7176878000757
+fixconv_100,gen_twh,Nuclear,public,863.1115809925735
+fixconv_100,gen_twh,Solar,public,787.24675168204
+fixconv_100,gen_twh,Solar,server,652.9096263152594
+fixconv_100,gen_twh,Wind,public,1307.2948285975947
+fixconv_100,gen_twh,Wind,server,317.12017299932245
+noconv_20,cap_gw,Battery,public,123.31560962390064
+noconv_20,cap_gw,Battery,server,25.241611676399458
+noconv_20,cap_gw,Biomass,public,2.393063
+noconv_20,cap_gw,Coal,public,157.33602100000002
+noconv_20,cap_gw,Distributed gen,public,103.28191119716512
+noconv_20,cap_gw,Geothermal,public,4.732267136466499
+noconv_20,cap_gw,Geothermal,server,1.7445698619919545
+noconv_20,cap_gw,Hydro,public,71.63789964557293
+noconv_20,cap_gw,Natural gas,public,471.6659851632609
+noconv_20,cap_gw,Nuclear,public,99.30854318431788
+noconv_20,cap_gw,Solar,public,486.99444523818346
+noconv_20,cap_gw,Solar,server,57.10193758719416
+noconv_20,cap_gw,Wind,public,458.68040150200375
+noconv_20,cap_gw,Wind,server,15.71422315024869
+noconv_20,gen_twh,Battery,public,215.30180564132152
+noconv_20,gen_twh,Battery,server,41.58521627555245
+noconv_20,gen_twh,Biomass,public,20.23496536005578
+noconv_20,gen_twh,Coal,public,1157.6779390640124
+noconv_20,gen_twh,Distributed gen,public,197.49657079297646
+noconv_20,gen_twh,Geothermal,public,41.29960371738365
+noconv_20,gen_twh,Geothermal,server,14.875297322525117
+noconv_20,gen_twh,Hydro,public,249.61291975844742
+noconv_20,gen_twh,Natural gas,public,1299.9106584398087
+noconv_20,gen_twh,Nuclear,public,865.3478019543356
+noconv_20,gen_twh,Solar,public,1101.3927100059059
+noconv_20,gen_twh,Solar,server,84.0395136353251
+noconv_20,gen_twh,Wind,public,1648.040690116591
+noconv_20,gen_twh,Wind,server,45.77806456990343
+noconv_40,cap_gw,Battery,public,119.76159739989141
+noconv_40,cap_gw,Battery,server,51.324648578230594
+noconv_40,cap_gw,Biomass,public,2.393063
+noconv_40,cap_gw,Coal,public,157.33602100000002
+noconv_40,cap_gw,Distributed gen,public,103.28187983884631
+noconv_40,cap_gw,Geothermal,public,4.211896482452544
+noconv_40,cap_gw,Geothermal,server,3.5842051029460227
+noconv_40,cap_gw,Hydro,public,71.5477595610847
+noconv_40,cap_gw,Natural gas,public,469.179053553789
+noconv_40,cap_gw,Nuclear,public,99.28562212449037
+noconv_40,cap_gw,Solar,public,462.29651181949225
+noconv_40,cap_gw,Solar,server,116.6847406736607
+noconv_40,cap_gw,Wind,public,446.55248415506287
+noconv_40,cap_gw,Wind,server,29.448083555841933
+noconv_40,gen_twh,Battery,public,205.05009190048187
+noconv_40,gen_twh,Battery,server,77.17790040048922
+noconv_40,gen_twh,Biomass,public,20.230279347754504
+noconv_40,gen_twh,Coal,public,1161.3269441527234
+noconv_40,gen_twh,Distributed gen,public,197.54413795986346
+noconv_40,gen_twh,Geothermal,public,36.76068693832104
+noconv_40,gen_twh,Geothermal,server,30.91291634108613
+noconv_40,gen_twh,Hydro,public,249.65807091273518
+noconv_40,gen_twh,Natural gas,public,1261.8971783605862
+noconv_40,gen_twh,Nuclear,public,865.2020591193956
+noconv_40,gen_twh,Solar,public,1046.6010755731004
+noconv_40,gen_twh,Solar,server,171.02135283321113
+noconv_40,gen_twh,Wind,public,1600.7091199164513
+noconv_40,gen_twh,Wind,server,86.36409647099829
+noconv_60,cap_gw,Battery,public,115.90080931981497
+noconv_60,cap_gw,Battery,server,77.57850853939742
+noconv_60,cap_gw,Biomass,public,2.393063
+noconv_60,cap_gw,Coal,public,157.33602100000002
+noconv_60,cap_gw,Distributed gen,public,103.28194474877138
+noconv_60,cap_gw,Geothermal,public,3.8249422544442395
+noconv_60,cap_gw,Geothermal,server,4.4610255197769515
+noconv_60,cap_gw,Hydro,public,71.6769321190351
+noconv_60,cap_gw,Natural gas,public,467.305583683736
+noconv_60,cap_gw,Nuclear,public,99.31055003676512
+noconv_60,cap_gw,Solar,public,435.61703531446443
+noconv_60,cap_gw,Solar,server,174.35019917259487
+noconv_60,cap_gw,Wind,public,434.88513972678754
+noconv_60,cap_gw,Wind,server,46.66583243225213
+noconv_60,gen_twh,Battery,public,194.32932746522488
+noconv_60,gen_twh,Battery,server,113.51634184261911
+noconv_60,gen_twh,Biomass,public,20.295704603115205
+noconv_60,gen_twh,Coal,public,1163.1234161572002
+noconv_60,gen_twh,Distributed gen,public,197.53106276696255
+noconv_60,gen_twh,Geothermal,public,33.383166080095386
+noconv_60,gen_twh,Geothermal,server,36.78955704229827
+noconv_60,gen_twh,Hydro,public,249.74230437977852
+noconv_60,gen_twh,Natural gas,public,1229.6828174842
+noconv_60,gen_twh,Nuclear,public,865.5505777418651
+noconv_60,gen_twh,Solar,public,987.8421083591559
+noconv_60,gen_twh,Solar,server,257.9249717056022
+noconv_60,gen_twh,Wind,public,1552.1162173093742
+noconv_60,gen_twh,Wind,server,137.32461980508594
+noconv_80,cap_gw,Battery,public,114.11874433363519
+noconv_80,cap_gw,Battery,server,104.48225768830683
+noconv_80,cap_gw,Biomass,public,2.393063
+noconv_80,cap_gw,Coal,public,157.33602100000002
+noconv_80,cap_gw,Distributed gen,public,103.28193571231836
+noconv_80,cap_gw,Geothermal,public,3.4667900981180315
+noconv_80,cap_gw,Geothermal,server,4.845861204902993
+noconv_80,cap_gw,Hydro,public,71.69214673722537
+noconv_80,cap_gw,Natural gas,public,464.90942415023113
+noconv_80,cap_gw,Nuclear,public,99.31882498915601
+noconv_80,cap_gw,Solar,public,417.0519027302104
+noconv_80,cap_gw,Solar,server,234.7877083962629
+noconv_80,cap_gw,Wind,public,420.6631312685162
+noconv_80,cap_gw,Wind,server,63.97837781612101
+noconv_80,gen_twh,Battery,public,188.76427020768855
+noconv_80,gen_twh,Battery,server,152.5272919060971
+noconv_80,gen_twh,Biomass,public,20.196998914898955
+noconv_80,gen_twh,Coal,public,1165.0596144767253
+noconv_80,gen_twh,Distributed gen,public,197.5788300836092
+noconv_80,gen_twh,Geothermal,public,30.25979619870294
+noconv_80,gen_twh,Geothermal,server,38.543488864898244
+noconv_80,gen_twh,Hydro,public,249.8616159439601
+noconv_80,gen_twh,Natural gas,public,1188.8647634226893
+noconv_80,gen_twh,Nuclear,public,865.4985449094406
+noconv_80,gen_twh,Solar,public,947.2181349097012
+noconv_80,gen_twh,Solar,server,347.01542939664444
+noconv_80,gen_twh,Wind,public,1494.408652493167
+noconv_80,gen_twh,Wind,server,190.70599334066176
+noconv_100,cap_gw,Battery,public,110.28510352476752
+noconv_100,cap_gw,Battery,server,132.1647878601077
+noconv_100,cap_gw,Biomass,public,2.393063
+noconv_100,cap_gw,Coal,public,157.33602100000002
+noconv_100,cap_gw,Distributed gen,public,103.28187038038153
+noconv_100,cap_gw,Geothermal,public,3.293333981320527
+noconv_100,cap_gw,Geothermal,server,5.051181861006855
+noconv_100,cap_gw,Hydro,public,71.62263842996083
+noconv_100,cap_gw,Natural gas,public,464.6981391335142
+noconv_100,cap_gw,Nuclear,public,99.29857635212318
+noconv_100,cap_gw,Solar,public,395.52793379405966
+noconv_100,cap_gw,Solar,server,296.19645143320054
+noconv_100,cap_gw,Wind,public,404.4235784301009
+noconv_100,cap_gw,Wind,server,80.47650079090036
+noconv_100,gen_twh,Battery,public,181.62598039746604
+noconv_100,gen_twh,Battery,server,188.96790034431808
+noconv_100,gen_twh,Biomass,public,20.161764149711075
+noconv_100,gen_twh,Coal,public,1167.8031729657628
+noconv_100,gen_twh,Distributed gen,public,197.5792614984329
+noconv_100,gen_twh,Geothermal,public,28.748288228629125
+noconv_100,gen_twh,Geothermal,server,38.83352189181659
+noconv_100,gen_twh,Hydro,public,249.9200570291413
+noconv_100,gen_twh,Natural gas,public,1157.3256182782861
+noconv_100,gen_twh,Nuclear,public,865.1722937700165
+noconv_100,gen_twh,Solar,public,900.0694249472359
+noconv_100,gen_twh,Solar,server,440.61079368147676
+noconv_100,gen_twh,Wind,public,1431.425489427226
+noconv_100,gen_twh,Wind,server,240.57980355508354

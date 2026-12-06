@@ -1,0 +1,80 @@
+Citation follow-up — 2026-12-05
+==============================
+
+main.tex now uses real citation keys for all identifiable matches in
+temoaDataCenterThreePillars.bib. References are generated with BibTeX using
+the iopart-num style, in order of citation. The supplied .bib is unchanged.
+Unmatched citations are visible as italic '(source needed: ...)' text;
+there are no invented bibliography records or undefined citation keys.
+The existing [CHECK] editorial markers remain.
+
+Entries to add or identify
+-------------------------
+1. Baker (2025): the work on improved grid optimization. No matching entry.
+   Owerko (2020) is already linked at the same location.
+2. Mueller (2026): the work on data-center health impacts. No matching entry.
+   nicholas_z_muller_climate_2026 concerns climate policy and income;
+   its metadata does not establish that it is the intended work.
+3. OEO CONUS 26-zone dataset (2026): the specific dataset/version citation.
+   Local source notes identify published v1 usp_26z_base.sqlite and
+   usp_26z_serverdemand.sqlite and this documentation URL:
+   https://datadocs.openenergyoutlook.org/en/latest/datasets.html
+4. EIA NEMS regional definitions: exact document/edition supporting the
+   regional-boundary comparison.
+5. NREL Electrification Futures Study: the load-profile source. Local notes
+   distinguish a 2018 report from the 2019 profile-data release:
+   https://data.nlr.gov/submissions/126
+6. Princeton REPEAT: the electrification-assumptions source. Local notes
+   indicate 2022 lineage, but do not retain the exact scenario.
+7. EIA AEO demand-growth inputs: the edition used in the model is NOT retained
+   in the SQLite, according to the local source notes. Do not automatically
+   reuse us_eia_annual_2026 (the introduction's forecast citation).
+   The original placeholder said 'IEA AEO'; the marker now identifies EIA.
+8. EIA generation inputs: identify the specific data product and vintage.
+   The generic '[EIA, PowerGenome]' placeholder was insufficient to choose one.
+9. PowerGenome: choose the software/data citation appropriate to the claim.
+   Local notes identify Schivley (2025), Model Intercomparison Project
+   PowerGenome Data Files, DOI 10.5281/zenodo.14906951, as the immediate
+   wind/solar resource archive. The existing schivley_process_2025 entry is
+   an intercomparison article, rather than that dataset.
+10. EIA Form 860M, June 2023, and PUDL processing: local notes record these
+    in the transmission-capacity source field. They also describe EPA IPM
+    transfer-capacity lineage with an unrecorded release. Confirm the intended
+    transmission source and wording before treating EIA 860M as evidence for
+    the draft's claim about observed interregional energy flows.
+
+Existing entries needing metadata review
+---------------------------------------
+- zeyen_temporal_2024: missing journal (BibTeX warning), volume, pages/article
+  number, and DOI. The IOP style omits article titles, so this reference
+  currently renders only its authors, year, and repository URL.
+- noauthor_data_nodate: title says 'Q2 2025 UPDATE', but URL ends in
+  '/q1-2026' and the draft refers to 2026. Author/organization and year absent.
+- noauthor_nobel_nodate: author/organization and year absent, though the title
+  and URL identify the 2024 prize.
+- noauthor_house_nodate: author and publication date absent. Matched by title
+  to the draft's 'Howland, 2026 (2)' placeholder.
+- european_union_commission_2024: draft placeholder referred to 2023;
+  the supplied entry is the 2024 consolidated version of Regulation 2023/1184.
+- shehabi_2024_2024: exported as an article with a division name in the journal
+  field; consider a report entry so the report title and institution print.
+- Several personal names are braced as corporate authors (e.g., Ethan Howland,
+  Linus Beer, Sam Bartlett and Joe Williams). Consider normalizing these fields.
+- EEI (2025) and Beer (2026) lack public URLs in the supplied entries.
+
+Context consulted
+-----------------
+../temoa/OEO2026CONUS26z_sources.txt
+../temoa/batches/elote/PLAN.md
+
+The citation wiring was checked against supplied metadata and local provenance;
+this pass did not externally fact-check the paper's claims or alter its model
+description. For example, the Methods dataset publication date still says
+May 2025, whereas the local source notes identify the published v1 as 2026.
+
+Validation
+----------
+From ioplatextemplate/:
+    latexmk -pdf -interaction=nonstopmode -halt-on-error main.tex
+Successful build: 22 bibliography items, no undefined citations/references.
+BibTeX warning: empty journal in zeyen_temporal_2024.

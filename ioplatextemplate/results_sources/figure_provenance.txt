@@ -1,0 +1,278 @@
+RESULTS FIGURE PROVENANCE — migrated 2026-12-02
+All image files preserve exact embedded presentation bytes. No plotting scripts were run.
+Descriptive filenames replace internal experiment names. Decorative images are archived only.
+The copied source guide records scripts, inputs, version discrepancies, and slide locations.
+
+IMAGE 01: results_sources/forest.jpg
+Embedded source: ppt/media/image1.jpg
+SHA-256: 472cc4a3382b7c123ec562d212782fee2e814cf5cd8be1cca490c66450720d7e
+
+IMAGE 02: results_sources/temoa_logo.png
+Embedded source: ppt/media/image2.png
+SHA-256: d10573d33fcaae5787ca02e2e4da98bd2e7c244618052a910f25fbc1cb4f53eb
+
+IMAGE 03: figures/results/standing_capacity_2040.png
+Embedded source: ppt/media/image3.png
+SHA-256: 199e260f2b422e62e27a46b907d709612a439017cb106c140c583bde39cd1755
+IMAGE 03 — Standing capacity by technology and scenario
+Used on slides: 7, 8
+PPTX ZIP member: ppt/media/image3.png
+Embedded SHA-256: 199e260f2b422e62e27a46b907d709612a439017cb106c140c583bde39cd1755
+Figure: /Users/david/Desktop/Todo/Hubs/temoa/figures/poster/elote_standing_capacity_bars_2040.png
+Match: identical decoded RGBA pixels; file encoding differs
+Source script: /Users/david/Desktop/Todo/Hubs/temoa/plot_elote_cap_gen_bars.py
+Data/input: /Users/david/Desktop/Todo/Hubs/temoa/output_files/papaya_lcoe_data/elote_cap_gen_bars.csv
+Data/input: /Users/david/Desktop/Todo/Hubs/temoa/output_files/lulo_no_dc_duals_3360h/conus_myopic_lulo_no_dc_duals.xlsx
+Data/input: /Users/david/Desktop/Todo/Hubs/temoa/output_files/lulo_geo_baseline_duals_3360h/conus_myopic_lulo_geo_baseline_duals.xlsx
+Data/input: /Users/david/Desktop/Todo/Hubs/temoa/output_files/papaya_v2_gas_cc_geo/conus_myopic_papaya_v2_gas_cc_geo.xlsx
+Regulated workbooks follow output_files/elote_pct{20,40,60,80,100}_fixconv_geo_3360h/elote_pct{coverage}_fixconv_geo_3360h.xlsx. The script reads Capacity_electricity and Activity_electricity; the poster subset is 20/40/60/80/100%.
+
+IMAGE 04: figures/results/national_average_cost_and_emissions.png
+Embedded source: ppt/media/image4.png
+SHA-256: d10ffe8a9bdf1fbcb4a6203fdacd59d1d312382276bd6b05cfdcda8025a1ab63
+IMAGE 04 — Public vs Data Center Average Cost & CO2 by Scenario
+Used on slides: 9, 10, 11
+PPTX ZIP member: ppt/media/image4.png
+Embedded SHA-256: d10ffe8a9bdf1fbcb4a6203fdacd59d1d312382276bd6b05cfdcda8025a1ab63
+Figure: /Users/david/Desktop/Todo/Hubs/temoa/figures/elote_avgcost_summary_fixconv.png
+Match: related current version; NOT an exact image match
+Figure: /Users/david/Desktop/Todo/Hubs/temoa/figures/poster/elote_avgcost_summary_fixconv.png
+Match: related current version; NOT an exact image match
+Source script: /Users/david/Desktop/Todo/Hubs/temoa/plot_elote_avgcost_summary.py
+Source script: /Users/david/Desktop/Todo/Hubs/temoa/extract_elote_figdata.py
+Data/input: /Users/david/Desktop/Todo/Hubs/temoa/output_files/papaya_lcoe_data/elote_avgcost_summary_fixconv.csv
+Data/input: /Users/david/Desktop/Todo/Hubs/temoa/output_files/papaya_lcoe_data/elote_summary.csv
+Data/input: /Users/david/Desktop/Todo/Hubs/temoa/output_files/papaya_lcoe_data/newbuild_avgcost_summary.csv
+Data/input: /Users/david/Desktop/Todo/Hubs/temoa/output_files/papaya_lcoe_data/gas_avgcost_summary.csv
+Data/input: /Users/david/Desktop/Todo/Hubs/temoa/output_files/papaya_lcoe_data/elote_co2_periods.csv
+Data/input: /Users/david/Desktop/Todo/Hubs/temoa/three_pillars/papaya_v2_cost_emissions.csv
+VERSION DIFFERENCE: the embedded figure is an earlier version. The current figure files are related sources, not exact matches. The embedded chart title reads “Public vs Data Center Average Cost & CO₂ by Scenario”; the current script has a revised title identifying the fixed fleet/0.99 converter. Emissions data/annotations may also differ. Preserve the embedded image when reproducing this exact deck. Usage: python plot_elote_avgcost_summary.py fixconv. Upstream extraction reads run workbooks, output_cost.csv, input SQLite databases, and manzana/output_cost_dumps/*_truncation.csv; see extract_elote_figdata.py.
+
+IMAGE 05: figures/results/regional_data_center_load_2040.png
+Embedded source: ppt/media/image5.png
+SHA-256: 83f7630a74987f6492c854dec45cd86e4fbacac07a5bd9d95e4a9d2ac429eabc
+IMAGE 05 — 2040 regional data center load map
+Used on slides: 12, 13
+PPTX ZIP member: ppt/media/image5.png
+Embedded SHA-256: 83f7630a74987f6492c854dec45cd86e4fbacac07a5bd9d95e4a9d2ac429eabc
+Figure: /Users/david/Desktop/Todo/Hubs/temoa/figures/conus_map_data_center_load_2040.png
+Match: exact file bytes (SHA-256)
+Figure: /Users/david/Desktop/Todo/Hubs/temoa/figures/conus_map_server_load_2040.png
+Match: exact file bytes (SHA-256)
+Figure: /Users/david/Desktop/Todo/Hubs/temoa/figures/usaee_revised/image17.png
+Match: exact file bytes (SHA-256)
+Source script: /Users/david/Desktop/Todo/Hubs/temoa/make_server_load_map_2040.py
+Data/input: /Users/david/Desktop/Todo/Hubs/temoa/v1-26z_conus_servers.sqlite
+Data/input: /Users/david/Desktop/Todo/Hubs/temoa/external/mip_26zone/conus_26z_latlon_simple.geojson
+Input forecast, not a solved output. Database tables DEMAND_SERVERS and DEMAND_ELC; period 2040. The legacy server-load filename is an identical alias.
+
+IMAGE 06: figures/results/regional_public_cost_change.png
+Embedded source: ppt/media/image6.png
+SHA-256: 47e44115f08ad16a8e137e86f8eb5e91cae1fb222e21d3ccb71767815daedb4e
+IMAGE 06 — Regional public average system cost change, no data centers to 100% 3P
+Used on slides: 14, 15
+PPTX ZIP member: ppt/media/image6.png
+Embedded SHA-256: 47e44115f08ad16a8e137e86f8eb5e91cae1fb222e21d3ccb71767815daedb4e
+Figure: /Users/david/Desktop/Todo/Hubs/temoa/figures/elote_avgcost_delta_noservers_vs_regulated_map.png
+Match: exact file bytes (SHA-256)
+Source script: /Users/david/Desktop/Todo/Hubs/temoa/plot_elote_avgcost_delta_maps.py
+Data/input: /Users/david/Desktop/Todo/Hubs/temoa/output_files/papaya_lcoe_data/elote_avgcost_delta_noservers_vs_regulated.csv
+Data/input: /Users/david/Desktop/Todo/Hubs/temoa/output_files/lulo_no_dc_duals_3360h/conus_myopic_lulo_no_dc_duals.xlsx
+Data/input: /Users/david/Desktop/Todo/Hubs/temoa/output_files/elote_pct100_fixconv_geo_3360h/elote_pct100_fixconv_geo_3360h.xlsx
+Data/input: /Users/david/Desktop/Todo/Hubs/temoa/manzana/conus_lulo_no_dc_duals_truncation.csv
+Data/input: /Users/david/Desktop/Todo/Hubs/temoa/manzana/output_cost_dumps/elote_pct100_fixconv_geo_3360h_truncation.csv
+Data/input: /Users/david/Desktop/Todo/Hubs/temoa/external/mip_26zone/conus_26z_latlon_simple.geojson
+Usage: python plot_elote_avgcost_delta_maps.py noservers. Public-grid Costs/Activity_distribution with capex truncation correction. No electricity import/export settlement. See script RUNS and noservers branch.
+
+IMAGE 07: figures/results/regional_public_emissions_change.png
+Embedded source: ppt/media/image7.png
+SHA-256: 1e62a5a499d88087ba491d7ecfea990374cb67f9f3f1e1b191f03098bd3d9002
+IMAGE 07 — Average annual public CO2 change, 100% 3P minus no data centers
+Used on slides: 16, 17
+PPTX ZIP member: ppt/media/image7.png
+Embedded SHA-256: 1e62a5a499d88087ba491d7ecfea990374cb67f9f3f1e1b191f03098bd3d9002
+Figure: /Users/david/Desktop/Todo/Hubs/temoa/figures/elote_100pct_3p_fixed_fleet_public_co2_delta_average_2027_2044.png
+Match: exact file bytes (SHA-256)
+Figure: /Users/david/Desktop/Todo/Hubs/temoa/figures/data_center_100pct_3p_public_co2_delta_average_2027_2044.png
+Match: exact file bytes (SHA-256)
+Figure: /Users/david/Desktop/Todo/Hubs/temoa/figures/usaee_revised/image23_average_annual.png
+Match: exact file bytes (SHA-256)
+Source script: /Users/david/Desktop/Todo/Hubs/temoa/plot_3p_average_annual_co2_map.py
+Data/input: /Users/david/Desktop/Todo/Hubs/temoa/output_files/lulo_no_dc_duals_3360h/conus_myopic_lulo_no_dc_duals.xlsx
+Data/input: /Users/david/Desktop/Todo/Hubs/temoa/output_files/elote_pct100_fixconv_geo_3360h/elote_pct100_fixconv_geo_3360h.xlsx
+Data/input: /Users/david/Desktop/Todo/Hubs/temoa/external/mip_26zone/conus_26z_latlon_simple.geojson
+Emissions sheets; period-duration weights 3/5/5/5 for 2027–2044; NYCW excluded. PROVENANCE DISCREPANCY: slide 16 text retains the earlier papaya free-fleet claims (-41.1 Mt/yr, -740 Mt cumulative, three positive regions), but the embedded map exactly matches the superseding Elote fixed-fleet/0.99-converter figure. PNG_INVENTORY.txt line 1305 documents the replacement as -9.3 Mt/yr and -167 Mt cumulative. The transcript intentionally retains the slide wording; it does not validate those claims.
+
+IMAGE 08: figures/results/regional_coverage_thresholds.png
+Embedded source: ppt/media/image8.png
+SHA-256: d416348c7975d06e934966f18ed02559029423d558d5b002842729c923997825
+IMAGE 08 — Regional coverage needed for sustained mitigation
+Used on slides: 18, 19, 20
+PPTX ZIP member: ppt/media/image8.png
+Embedded SHA-256: d416348c7975d06e934966f18ed02559029423d558d5b002842729c923997825
+Figure: /Users/david/Desktop/Todo/Hubs/temoa/figures/coverage_needed_nyup_excluding_2030_marginal_cost_5x5.png
+Match: exact file bytes (SHA-256)
+Source script: /Users/david/Desktop/Todo/Hubs/temoa/plot_coverage_needed_sustained_mitigation.py
+Source script: /Users/david/Desktop/Todo/Hubs/temoa/plot_elote_coverage_needed_geofacet.py
+Source script: /Users/david/Desktop/Todo/Hubs/temoa/extract_elote_coverage_needed.py
+Data/input: /Users/david/Desktop/Todo/Hubs/temoa/output_files/papaya_lcoe_data/elote_coverage_needed_data.csv
+Data/input: /Users/david/Desktop/Todo/Hubs/temoa/output_files/coverage_needed_nyup_excluding_2030_marginal_cost.csv
+Usage: python plot_coverage_needed_sustained_mitigation.py --nyup-mc exclude2030. Coverage points 10/20/30/40/60/80/90/100%; sustained mitigation must hold at all higher tested levels. NYUP marginal cost excludes 2030–2034 and reweights remaining years 3:5:5. The extractor lists source run workbooks, commodity_duals.csv[.gz], input SQLite databases, and capex truncation files. PNG_INVENTORY.txt line 1315 records the definitions.
+
+IMAGE 09: figures/results/earlier_model_generation_mix.png
+Embedded source: ppt/media/image9.png
+SHA-256: ed90ca3e2e5827583d4d88c492313dc2a0f7e140a0aa5ed0b39e87e3d6ac25af
+IMAGE 09 — Generation mix for unregulated data centers and 100% 3P
+Used on slides: 24, 25
+PPTX ZIP member: ppt/media/image9.png
+Embedded SHA-256: ed90ca3e2e5827583d4d88c492313dc2a0f7e140a0aa5ed0b39e87e3d6ac25af
+Figure: /Users/david/Desktop/Todo/Hubs/temoa/figures/generation_mix_data_centers_2027_2040.png
+Match: exact file bytes (SHA-256)
+Source script: /Users/david/Desktop/Todo/Hubs/temoa/plot_generation_mix_data_centers.py
+Source script: /Users/david/Desktop/Todo/Hubs/temoa/extract_newbuild_gen_cap_bars.py
+Data/input: /Users/david/Desktop/Todo/Hubs/temoa/output_files/papaya_lcoe_data/generation_mix_data_centers_2027_2040.csv
+Data/input: /Users/david/Desktop/Todo/Hubs/temoa/output_files/papaya_lcoe_data/newbuild_gen_cap_bars.csv
+Data/input: /Users/david/Desktop/Todo/Hubs/temoa/output_files/lulo_geo_baseline_duals_3360h/conus_myopic_lulo_geo_baseline_duals.xlsx
+Data/input: /Users/david/Desktop/Todo/Hubs/temoa/output_files/papaya_v3_pct100_geo/conus_myopic_papaya_v3_pct100_geo.xlsx
+Data/input: /Users/david/Desktop/Todo/Hubs/temoa/three_pillars/conus_26z_lychee_3360h.sqlite
+Baseline workbook Activity_electricity; 100% 3P category extract; DEMAND_SERVERS for load. Battery discharge is a separate marker. The extract script documents the papaya-v3 geo source and the legacy non-geo option.
+
+IMAGE 10: figures/results/system_cost_and_effective_charge.png
+Embedded source: ppt/media/image10.png
+SHA-256: 13d166ad0259e9a19e91e3caf501f9968cf428bbbd098542c2ed6d01747aa7b7
+IMAGE 10 — Effective data center charge to mitigate bulk system cost increase
+Used on slides: 26
+PPTX ZIP member: ppt/media/image10.png
+Embedded SHA-256: 13d166ad0259e9a19e91e3caf501f9968cf428bbbd098542c2ed6d01747aa7b7
+Figure: /Users/david/Desktop/Todo/Hubs/temoa/figures/elote_npvcost2040_effective_rate_fixconv.png
+Match: identical decoded RGBA pixels; file encoding differs
+Figure: /Users/david/Desktop/Todo/Hubs/temoa/figures/poster/elote_npvcost2040_effective_rate_fixconv.png
+Match: identical decoded RGBA pixels; file encoding differs
+Source script: /Users/david/Desktop/Todo/Hubs/temoa/plot_elote_npvcost2040_effective_rate.py
+Source script: /Users/david/Desktop/Todo/Hubs/temoa/plot_npvcost2040_effective_rate.py
+Source script: /Users/david/Desktop/Todo/Hubs/temoa/extract_elote_figdata.py
+Data/input: /Users/david/Desktop/Todo/Hubs/temoa/output_files/papaya_lcoe_data/elote_npvcost2040_effective_rate_fixconv_values.csv
+Data/input: /Users/david/Desktop/Todo/Hubs/temoa/output_files/papaya_lcoe_data/elote_summary.csv
+Data/input: /Users/david/Desktop/Todo/Hubs/temoa/output_files/papaya_lcoe_data/npvcost2040_effective_rate_gas_options_values.csv
+Data/input: /Users/david/Desktop/Todo/Hubs/temoa/three_pillars/conus_26z_papaya_v2_gas_ct_3360h.sqlite
+Usage: python plot_elote_npvcost2040_effective_rate.py fixconv. No-data-center, unregulated, and gas reference values come from the reference CSV; covered scenarios from elote_summary.csv. The imported helper loads discounted data center demand from the input database.
+
+IMAGE 11: figures/results/regional_energy_balance_changes.png
+Embedded source: ppt/media/image11.png
+SHA-256: ce07b1c5a859d66762c321775d8bcc33090247becb136975b1cca9628a633b1b
+IMAGE 11 — Energy balance in regions with increased CO2 after 100% 3P
+Used on slides: 27
+PPTX ZIP member: ppt/media/image11.png
+Embedded SHA-256: ce07b1c5a859d66762c321775d8bcc33090247becb136975b1cca9628a633b1b
+Figure: /Users/david/Desktop/Todo/Hubs/temoa/figures/elote_co2_above_nodc_flows.png
+Match: exact file bytes (SHA-256)
+Source script: /Users/david/Desktop/Todo/Hubs/temoa/plot_elote_co2_above_nodc_flows.py
+Data/input: /Users/david/Desktop/Todo/Hubs/temoa/output_files/papaya_lcoe_data/elote_co2_above_nodc_flows.csv
+Data/input: /Users/david/Desktop/Todo/Hubs/temoa/output_files/papaya_lcoe_data/elote_co2_above_nodc_flows_allperiod_avg.csv
+Data/input: /Users/david/Desktop/Todo/Hubs/temoa/output_files/lulo_no_dc_duals_3360h/conus_myopic_lulo_no_dc_duals.xlsx
+Data/input: /Users/david/Desktop/Todo/Hubs/temoa/output_files/elote_pct100_fixconv_geo_3360h/elote_pct100_fixconv_geo_3360h.xlsx
+Data/input: /Users/david/Desktop/Todo/Hubs/temoa/three_pillars/conus_26z_elote_pct100_conv_template_geo_3360h.sqlite
+Workbook sheets Activity_electricity, Activity_transmission, Emissions; transmission efficiency from the converter template DB. Duration-weighted 2027–2044. Inventory lines 1297 and 1307 describe the source and update.
+
+IMAGE 12: figures/results/texas_hourly_dispatch.png
+Embedded source: ppt/media/image12.png
+SHA-256: 63fca53b3fbc35bf297f04dfa1eb6b05efba4373faa91ac00432258c499ad3f1
+IMAGE 12 — TREW week-14 hourly dispatch comparison
+Used on slides: 28
+PPTX ZIP member: ppt/media/image12.png
+Embedded SHA-256: 63fca53b3fbc35bf297f04dfa1eb6b05efba4373faa91ac00432258c499ad3f1
+Figure: /Users/david/Desktop/Todo/Hubs/temoa/figures/elote_100pct_3p_vs_unregulated_hourly_TREW_wk14.png
+Match: exact file bytes (SHA-256)
+Source script: /Users/david/Desktop/Todo/Hubs/temoa/plot_elote_vs_unregulated_hourly.py
+Data/input: /Users/david/Desktop/Todo/Hubs/temoa/output_files/elote_vs_unregulated_hourly/profiles.csv
+Data/input: /Users/david/Desktop/Todo/Hubs/temoa/output_files/baseline_vs_newbuild_hourly/profiles.csv
+Data/input: /Users/david/Desktop/Todo/Hubs/temoa/output_files/elote_pct100_fixconv_geo_3360h/dispatch_flow_out.csv.gz
+Baseline profiles reused from the baseline cache; Elote profiles extracted from compressed fixed-fleet dispatch. Filtered to TREW, week 14.
+
+IMAGE 13: figures/results/florida_hourly_dispatch.png
+Embedded source: ppt/media/image13.png
+SHA-256: 2d220559cd5d214fcbf506c0f3abc7b5523afe7e119278aa3cdd9caf0a16e1dd
+IMAGE 13 — FRCC week-14 hourly dispatch comparison
+Used on slides: 29
+PPTX ZIP member: ppt/media/image13.png
+Embedded SHA-256: 2d220559cd5d214fcbf506c0f3abc7b5523afe7e119278aa3cdd9caf0a16e1dd
+Figure: /Users/david/Desktop/Todo/Hubs/temoa/figures/elote_100pct_3p_vs_unregulated_hourly_FRCC_wk14.png
+Match: exact file bytes (SHA-256)
+Source script: /Users/david/Desktop/Todo/Hubs/temoa/plot_elote_vs_unregulated_hourly.py
+Data/input: /Users/david/Desktop/Todo/Hubs/temoa/output_files/elote_vs_unregulated_hourly/profiles.csv
+Data/input: /Users/david/Desktop/Todo/Hubs/temoa/output_files/baseline_vs_newbuild_hourly/profiles.csv
+Data/input: /Users/david/Desktop/Todo/Hubs/temoa/output_files/elote_pct100_fixconv_geo_3360h/dispatch_flow_out.csv.gz
+Same source chain as image 12; filtered to FRCC, week 14.
+
+IMAGE 14: figures/results/renewable_resource_caps.png
+Embedded source: ppt/media/image14.png
+SHA-256: 016a4537c64ca80f01000c94f56e54318b5ebc963f38dc11cc8ec100def63adf
+IMAGE 14 — 2040 wind/solar resource caps and selected investment-cost bins
+Used on slides: 30
+PPTX ZIP member: ppt/media/image14.png
+Embedded SHA-256: 016a4537c64ca80f01000c94f56e54318b5ebc963f38dc11cc8ec100def63adf
+Figure: /Users/david/Desktop/Todo/Hubs/temoa/figures/elote_resource_caps_cost_bins_2040_geofacet.png
+Match: exact file bytes (SHA-256)
+Source script: /Users/david/Desktop/Todo/Hubs/temoa/plot_elote_resource_caps_cost_bins.py
+Data/input: /Users/david/Desktop/Todo/Hubs/temoa/output_files/elote_resource_caps_cost_bins_2040.csv
+Data/input: /Users/david/Desktop/Todo/Hubs/temoa/three_pillars/conus_26z_elote_pct100_conv_template_geo_3360h.sqlite
+Data/input: /Users/david/Desktop/Todo/Hubs/davidlikeslearning.github.io/data/elote-regions.csv
+The plotting script explicitly reads the sibling dashboard CSV and the 100% 3P converter-template database (including limit_capacity). The dashboard CSV path is outside the temoa repository but is included because it is an actual input.
+
+IMAGE 15: figures/results/technology_screening_lcoe.png
+Embedded source: ppt/media/image15.png
+SHA-256: 63a86c2b89f8687c8d30d7f99aea752de7c834579d94335ff9b42fc32abc9da9
+IMAGE 15 — First-year LCOE by technology, 2035 CONUS
+Used on slides: 31
+PPTX ZIP member: ppt/media/image15.png
+Embedded SHA-256: 63a86c2b89f8687c8d30d7f99aea752de7c834579d94335ff9b42fc32abc9da9
+Figure: /Users/david/Desktop/Todo/Hubs/temoa/figures/usaee_revised/image30.png
+Match: exact file bytes (SHA-256)
+Source script: /Users/david/Desktop/Todo/Hubs/temoa/plot_lcoe_2035.py
+Source script: /Users/david/Desktop/Todo/Hubs/temoa/papaya_lcoe_fuel.py
+Source script: /Users/david/Desktop/Todo/Hubs/temoa/first_year_lcoe.py
+Data/input: /Users/david/Desktop/Todo/Hubs/temoa/v1-26z_conus_servers.sqlite
+Exact archived slide image is the usaee_revised file. Related current figure: figures/lcoe_2035_by_tech.png, which differs in pixels/wording. plot_lcoe_2035.py is the identifiable source for this chart family; the exact historical revision that generated image30.png was not established. Input-parameter screening LCOE, not solved model dispatch. first_year_lcoe.py is a related calculation helper, not the plotting entry point.
+
+IMAGE 16: figures/results/texas_network_dispatch.png
+Embedded source: ppt/media/image16.png
+SHA-256: 63e5d61c14a771e35e768cd6dc937df21dbdd3b0bd696f27728d335baadda416
+IMAGE 16 — Texas calibrated grid, Temoa years as-is
+Used on slides: 32
+PPTX ZIP member: ppt/media/image16.png
+Embedded SHA-256: 63e5d61c14a771e35e768cd6dc937df21dbdd3b0bd696f27728d335baadda416
+Figure: /Users/david/Desktop/Todo/Hubs/temoa/figures/usaee_revised/image9.png
+Match: exact file bytes (SHA-256)
+Figure: /Users/david/Desktop/Todo/Hubs/temoa/figures/dcopf_texas_asis_baseline_vs_newbuild3p.png
+Match: identical decoded RGBA pixels; file encoding differs
+Source script: /Users/david/Desktop/Todo/Hubs/temoa/dc_opf/plot_stage0_years.py
+Source script: /Users/david/Desktop/Todo/Hubs/temoa/dc_opf/summarize_stage0.py
+Source script: /Users/david/Desktop/Todo/Hubs/temoa/dc_opf/eval_calib_grid.py
+Data/input: /Users/david/Desktop/Todo/Hubs/temoa/dc_opf/results/tx_stage0_summary.csv
+Data/input: /Users/david/Desktop/Todo/Hubs/temoa/dc_opf/results/tx_calib2025_eval.csv
+Data/input: /Users/david/Desktop/Todo/Hubs/temoa/dc_opf/data/tx_grid_2025_hybrid.csv
+Summary tags base_cal2025h and nb3p_cal2025h. Underlying Temoa runs: lulo_geo_baseline_duals_3360h and papaya_v3_pct100_geo. See dc_opf/TEXAS_YEARS_PLAN.md and PNG_INVENTORY.txt lines 1228–1235 for calibration and experiment limitations. DC in dc_opf means direct-current power flow.
+
+IMAGE 17: figures/results/texas_network_additions.png
+Embedded source: ppt/media/image17.png
+SHA-256: a8e3068d8d50d48f9601c76c407d3530f316f0020736c348cb9063d8e30465b9
+IMAGE 17 — Texas minimum line and transformer additions
+Used on slides: 33
+PPTX ZIP member: ppt/media/image17.png
+Embedded SHA-256: a8e3068d8d50d48f9601c76c407d3530f316f0020736c348cb9063d8e30465b9
+Figure: /Users/david/Desktop/Todo/Hubs/temoa/figures/usaee_revised/image15.png
+Match: exact file bytes (SHA-256)
+Figure: /Users/david/Desktop/Todo/Hubs/temoa/figures/dcopf_texas_tep_baseline_vs_newbuild3p.png
+Match: identical decoded RGBA pixels; file encoding differs
+Source script: /Users/david/Desktop/Todo/Hubs/temoa/dc_opf/plot_tep_years.py
+Source script: /Users/david/Desktop/Todo/Hubs/temoa/dc_opf/tx_dcopf_stage.py
+Source script: /Users/david/Desktop/Todo/Hubs/temoa/dc_opf/eval_calib_grid.py
+Data/input: /Users/david/Desktop/Todo/Hubs/temoa/dc_opf/results/tx_stage_additions_summary.csv
+Data/input: /Users/david/Desktop/Todo/Hubs/temoa/dc_opf/results/tx_stageA_summary.csv
+Data/input: /Users/david/Desktop/Todo/Hubs/temoa/dc_opf/results/tx_calib2025_eval.csv
+Data/input: /Users/david/Desktop/Todo/Hubs/temoa/dc_opf/STATUS_2026-10-09.md
+Calibration additions and GW-mile constants are documented in STATUS_2026-10-09.md section 3.2. Inventory lines 1237–1239 record version updates and that seven of eight stages reached the iteration limit. The exact archived image and current named figure have identical pixels.
+
+IMAGE 18: results_sources/lake.jpg
+Embedded source: ppt/media/image18.jpg
+SHA-256: 9546e55497849bcd43da6cd217846d8fd2969cab40a86d29e8ba22f9840b0660

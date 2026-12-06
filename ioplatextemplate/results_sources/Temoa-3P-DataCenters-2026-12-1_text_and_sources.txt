@@ -1,0 +1,761 @@
+TEMOA PRESENTATION — SLIDE TEXT AND FIGURE SOURCE GUIDE
+Extracted 2026-12-02
+Presentation: /Users/david/Desktop/Todo/Hubs/proposal/Temoa-3P-DataCenters-2026-12-1.pptx
+Temoa source root: /Users/david/Desktop/Todo/Hubs/temoa
+
+READING THIS FILE
+All native slide text is transcribed below in slide order, including titles, captions, and tables. Speaker notes are excluded. Text inside raster images is represented by image citations rather than OCR. Original spelling, punctuation, unfinished sentences, and hard line breaks are retained. Slide-number placeholders are represented by the slide headings. Blank table cells remain blank. Bullets and indentation are represented in plain text where encoded.
+Slide titles appear in the text itself. Slides containing only a figure have no invented slide title. The slide 22 title “Extra Slides” marks the appendix. No separate named PowerPoint sections were found.
+Each image citation gives the local figure path and script, with detailed data provenance in the IMAGE SOURCE REGISTER after the transcript. Paths are absolute so another user of this machine can locate them. File availability reflects extraction time. No source plotting scripts were run and no source files were modified.
+Match labels distinguish identical file bytes, identical decoded pixels, related current versions, and missing standalone sources. For missing or historical images, the exact original remains inside the PPTX at the stated ZIP member. The deck can be opened as a ZIP archive to retrieve it.
+Source discrepancies are documented in the register, particularly images 4 and 7. They are not corrections to the transcript.
+
+==============================================================================
+SLIDE 1
+==============================================================================
+
+Policies on Cost & Emissions from Data Center Load
+
+
+David J Florez Rodriguez
+
+
+[Image 01: Evergreen forest photograph]
+Figure in temoa folder: NOT LOCATED
+Data/source details: IMAGE 01 in register below.
+Exact embedded original: /Users/david/Desktop/Todo/Hubs/proposal/Temoa-3P-DataCenters-2026-12-1.pptx :: ppt/media/image1.jpg
+
+==============================================================================
+SLIDE 2
+==============================================================================
+
+Data center policy
+
+Data center electricity use may rise 5–10× by 2050 (EPRI, EIA, IEA 2026) and infrastructure must serve them, impacting costs emissions, reliability (CJA, NAACP, WRI, NERC 2026)
+
+What procurement requirements would protect public grid costs and emissions?
+
+
+==============================================================================
+SLIDE 3
+==============================================================================
+
+Exploring Data Center Policies
+What procurement requirements would protect public grid costs and emissions?
+
+We apply the three-pillars’ clean energy requirements to fractions and the whole of data center loads within a 2027-2040, regional, capacity expansion model.
+
+
+
+==============================================================================
+SLIDE 4
+==============================================================================
+
+“Three pillars” for clean electricity
+● Additionality: NEW renewable generation. not claiming existing clean supply.
+● Hourly matching: clean electricity meets the required load in each hour.
+● Deliverability: generation and load in the same region.
+
+Same policy as green Hydrogen : (EU Delegated Regulation 2023; 1184 US Treasury 45V final rule 2025).
+
+
+==============================================================================
+SLIDE 5
+==============================================================================
+
+US Regional Energy Model
+20 weeks, hourly, 26 zones, 2027-2040
+Linearly minimize of system cost with
+● Capex investments 
+● Dispatch/Curtailment
+● Retirement
+
+● Load Shedding
+● Storage
+● Regional Transmission
+
+[Image 02: Temoa logo]
+Figure in temoa folder: NOT LOCATED
+Data/source details: IMAGE 02 in register below.
+Exact embedded original: /Users/david/Desktop/Todo/Hubs/proposal/Temoa-3P-DataCenters-2026-12-1.pptx :: ppt/media/image2.png
+
+==============================================================================
+SLIDE 6
+==============================================================================
+
+Scenarios
+No data centers
+Data centers 
+  without requirements
+  with “3 pillars”
+  with X% of each hour’s load under “3 pillars” 
+( X = [10,20, …, 90, 100] )
+  met with Combined Cycle (CC) Natural Gas
+  We assume that data centers pay for the capacity built to fulfill “3 pillars” requirement.
+
+
+
+==============================================================================
+SLIDE 7
+==============================================================================
+
+Three pillars expand solar, wind and storage
+
+Even without servers, we see a 45% growth in 
+needed capacity by 2040. This jumps to 59% 
+growth with projected data center load, and 
+fulfilling these data center demands with all 
+clean energy nearly needs 76% of our 2027 
+capacity since wind and solar must overbuild 
+by 210 GW. This renewable build out is two thirds solar, mostly replacing gas. The implementation of clean energy “3 pillars” requirements causes an 80% increase of battery capacity given that data center load materializes. 
+
+[Image 03: Standing capacity by technology and scenario]
+Figure: /Users/david/Desktop/Todo/Hubs/temoa/figures/poster/elote_standing_capacity_bars_2040.png
+Match: identical decoded RGBA pixels; file encoding differs
+Source script: /Users/david/Desktop/Todo/Hubs/temoa/plot_elote_cap_gen_bars.py
+Data/source details: IMAGE 03 in register below.
+
+==============================================================================
+SLIDE 8
+==============================================================================
+
+Three pillars expand solar, wind and storage
+
+[Image 03: Standing capacity by technology and scenario]
+Figure: /Users/david/Desktop/Todo/Hubs/temoa/figures/poster/elote_standing_capacity_bars_2040.png
+Match: identical decoded RGBA pixels; file encoding differs
+Source script: /Users/david/Desktop/Todo/Hubs/temoa/plot_elote_cap_gen_bars.py
+Data/source details: IMAGE 03 in register below.
+
+==============================================================================
+SLIDE 9
+==============================================================================
+
+Grid impact: bulk system costs
+By 2040, electricity demand without data 
+centers requires about 1.8 TW of capacity 
+and $2.8T in system cost. Data center loads 
+raises this to 2 TW and $3.1T, and “3 pillars” compliance increases these to 2.2 TW and $3.5T. Despite the extra cost, average public system cost falls from $42/MWh to $36/MWh after “3 pillars” requirements (-14%) while CO₂ emissions fall from 1.71 to 1.58 Gt/year, (-8%). So “3 pillars” requirements reduce average public costs almost twice as quickly as they reduce national CO₂ emissions, while shifting clean-energy costs to data centers.
+
+[Image 04: Public vs Data Center Average Cost & CO2 by Scenario]
+Figure: /Users/david/Desktop/Todo/Hubs/temoa/figures/elote_avgcost_summary_fixconv.png
+Match: related current version; NOT an exact image match
+Figure: /Users/david/Desktop/Todo/Hubs/temoa/figures/poster/elote_avgcost_summary_fixconv.png
+Match: related current version; NOT an exact image match
+Source script: /Users/david/Desktop/Todo/Hubs/temoa/plot_elote_avgcost_summary.py
+Data/source details: IMAGE 04 in register below.
+Exact embedded original: /Users/david/Desktop/Todo/Hubs/proposal/Temoa-3P-DataCenters-2026-12-1.pptx :: ppt/media/image4.png
+
+==============================================================================
+SLIDE 10
+==============================================================================
+
+Grid impact: Costs & CO₂
+• Data center loads with no 
+requirements raise public
+costs by about 10%
+• Requiring 60%  “3 pillars” coverage mitigates costs, but CO₂ returning  to pre-data center levels requires 100% “3 pillars” 
+• Requiring “3 pillars” clean energy for 20% of data centers is cheaper for data centers than gas-fed servers and reduces some CO₂ emissions
+
+
+[Image 04: Public vs Data Center Average Cost & CO2 by Scenario]
+Figure: /Users/david/Desktop/Todo/Hubs/temoa/figures/elote_avgcost_summary_fixconv.png
+Match: related current version; NOT an exact image match
+Figure: /Users/david/Desktop/Todo/Hubs/temoa/figures/poster/elote_avgcost_summary_fixconv.png
+Match: related current version; NOT an exact image match
+Source script: /Users/david/Desktop/Todo/Hubs/temoa/plot_elote_avgcost_summary.py
+Data/source details: IMAGE 04 in register below.
+Exact embedded original: /Users/david/Desktop/Todo/Hubs/proposal/Temoa-3P-DataCenters-2026-12-1.pptx :: ppt/media/image4.png
+
+==============================================================================
+SLIDE 11
+==============================================================================
+
+Clean procurement lowers public average costs, data centers pay
+
+[Image 04: Public vs Data Center Average Cost & CO2 by Scenario]
+Figure: /Users/david/Desktop/Todo/Hubs/temoa/figures/elote_avgcost_summary_fixconv.png
+Match: related current version; NOT an exact image match
+Figure: /Users/david/Desktop/Todo/Hubs/temoa/figures/poster/elote_avgcost_summary_fixconv.png
+Match: related current version; NOT an exact image match
+Source script: /Users/david/Desktop/Todo/Hubs/temoa/plot_elote_avgcost_summary.py
+Data/source details: IMAGE 04 in register below.
+Exact embedded original: /Users/david/Desktop/Todo/Hubs/proposal/Temoa-3P-DataCenters-2026-12-1.pptx :: ppt/media/image4.png
+
+==============================================================================
+SLIDE 12
+==============================================================================
+
+Regional Impacts
+
+PJM, TX, WI, NV have largest
+data center load.
+
+Importantly, PJM and TX have 
+a large percent of their total loads coming from data centers. Some regions have less than 1% of their load coming from data centers.  
+
+[Image 05: 2040 regional data center load map]
+Figure: /Users/david/Desktop/Todo/Hubs/temoa/figures/conus_map_data_center_load_2040.png
+Match: exact file bytes (SHA-256)
+Figure: /Users/david/Desktop/Todo/Hubs/temoa/figures/conus_map_server_load_2040.png
+Match: exact file bytes (SHA-256)
+Figure: /Users/david/Desktop/Todo/Hubs/temoa/figures/usaee_revised/image17.png
+Match: exact file bytes (SHA-256)
+Source script: /Users/david/Desktop/Todo/Hubs/temoa/make_server_load_map_2040.py
+Data/source details: IMAGE 05 in register below.
+
+==============================================================================
+SLIDE 13
+==============================================================================
+
+PJM, TX, WI, NV see heavy data center loads
+
+
+[Image 05: 2040 regional data center load map]
+Figure: /Users/david/Desktop/Todo/Hubs/temoa/figures/conus_map_data_center_load_2040.png
+Match: exact file bytes (SHA-256)
+Figure: /Users/david/Desktop/Todo/Hubs/temoa/figures/conus_map_server_load_2040.png
+Match: exact file bytes (SHA-256)
+Figure: /Users/david/Desktop/Todo/Hubs/temoa/figures/usaee_revised/image17.png
+Match: exact file bytes (SHA-256)
+Source script: /Users/david/Desktop/Todo/Hubs/temoa/make_server_load_map_2040.py
+Data/source details: IMAGE 05 in register below.
+
+==============================================================================
+SLIDE 14
+==============================================================================
+
+3 Pillars reduces public 
+data center costs
+
+Data centers raise (load-weighted) 
+national average system cost from 
+$37.1 to $38.4/MWh. The largest regional 
+increases occur in ISNE (+$7.8/MWh), CASO (+$4.1), MISE (+$4.0), and SRCA (+$3.3). With 100% 3P, CASO remains $2.2/MWh above the no-data-center case, partly because less low-cost electricity is transmitted from the Northwest. In contrast, TREW (−$7.8/MWh) and the PJM regions benefit substantially under regulation.
+
+[Image 06: Regional public average system cost change, no data centers to 100% 3P]
+Figure: /Users/david/Desktop/Todo/Hubs/temoa/figures/elote_avgcost_delta_noservers_vs_regulated_map.png
+Match: exact file bytes (SHA-256)
+Source script: /Users/david/Desktop/Todo/Hubs/temoa/plot_elote_avgcost_delta_maps.py
+Data/source details: IMAGE 06 in register below.
+
+==============================================================================
+SLIDE 15
+==============================================================================
+
+3 Pillars reduces public data center costs
+
+
+[Image 06: Regional public average system cost change, no data centers to 100% 3P]
+Figure: /Users/david/Desktop/Todo/Hubs/temoa/figures/elote_avgcost_delta_noservers_vs_regulated_map.png
+Match: exact file bytes (SHA-256)
+Source script: /Users/david/Desktop/Todo/Hubs/temoa/plot_elote_avgcost_delta_maps.py
+Data/source details: IMAGE 06 in register below.
+
+==============================================================================
+SLIDE 16
+==============================================================================
+
+3 pillars can’t undo data 
+center CO₂ in all regions
+
+Across the 2027–2044 model 
+horizon, 100% 3P reduces CO₂ 
+emissions in 22 of 25 regions 
+relative to the no-data center case. The largest reductions occurs in SRCA (−12.3 Mt/yr), MISC (−4.0), SRSE (−3.6), and MISW (−3.6). Only PJME (+3.0 Mt/yr), RMRG (+0.5), and SRCE (+0.3) experience average increases. Overall, mapped public emissions decline by approximately 41.1 Mt/yr, totaling about 740 Mt less CO₂ over 2027–2044.
+
+
+[Image 07: Average annual public CO2 change, 100% 3P minus no data centers]
+Figure: /Users/david/Desktop/Todo/Hubs/temoa/figures/elote_100pct_3p_fixed_fleet_public_co2_delta_average_2027_2044.png
+Match: exact file bytes (SHA-256)
+Figure: /Users/david/Desktop/Todo/Hubs/temoa/figures/data_center_100pct_3p_public_co2_delta_average_2027_2044.png
+Match: exact file bytes (SHA-256)
+Figure: /Users/david/Desktop/Todo/Hubs/temoa/figures/usaee_revised/image23_average_annual.png
+Match: exact file bytes (SHA-256)
+Source script: /Users/david/Desktop/Todo/Hubs/temoa/plot_3p_average_annual_co2_map.py
+Data/source details: IMAGE 07 in register below.
+
+==============================================================================
+SLIDE 17
+==============================================================================
+
+3 pillars can’t undo data center CO₂ in
+ PJM, RMRG
+
+
+[Image 07: Average annual public CO2 change, 100% 3P minus no data centers]
+Figure: /Users/david/Desktop/Todo/Hubs/temoa/figures/elote_100pct_3p_fixed_fleet_public_co2_delta_average_2027_2044.png
+Match: exact file bytes (SHA-256)
+Figure: /Users/david/Desktop/Todo/Hubs/temoa/figures/data_center_100pct_3p_public_co2_delta_average_2027_2044.png
+Match: exact file bytes (SHA-256)
+Figure: /Users/david/Desktop/Todo/Hubs/temoa/figures/usaee_revised/image23_average_annual.png
+Match: exact file bytes (SHA-256)
+Source script: /Users/david/Desktop/Todo/Hubs/temoa/plot_3p_average_annual_co2_map.py
+Data/source details: IMAGE 07 in register below.
+
+==============================================================================
+SLIDE 18
+==============================================================================
+
+Regions differ in impact
+Data center impacts vary substantially across
+regions. In ten regions including BASN, 
+CANO, the PJMs, and TREW, average 
+system cost returns to the no data-center 
+benchmark at 10% coverage, even when 
+emissions or marginal cost require higher 
+coverage. This divergence is because average system cost spreads capital, fixed operating, fuel, and other system costs across total electricity delivered, whereas marginal cost is the shadow value of serving one additional MWh and can change sharply when a clean-energy floor, transmission limit, or resource constraint binds. Regions dominated by 
+
+[Image 08: Regional coverage needed for sustained mitigation]
+Figure: /Users/david/Desktop/Todo/Hubs/temoa/figures/coverage_needed_nyup_excluding_2030_marginal_cost_5x5.png
+Match: exact file bytes (SHA-256)
+Source script: /Users/david/Desktop/Todo/Hubs/temoa/plot_coverage_needed_sustained_mitigation.py
+Data/source details: IMAGE 08 in register below.
+
+==============================================================================
+SLIDE 19
+==============================================================================
+
+Regions such as MISE, RMRG, and others 
+are harder to mitigate because the policy 
+requirements can remove local flexibility 
+and transmission imports that were otherwise
+ available. RMRG’s public grid surrenders 
+8 TWh of Wind and adds 2 TWh of coal, 
+for example. Though full 3 pillars requirements 
+on data centers leave remaining emissions gaps at 100% coverage, there are small, under 3%. CASO is the clearest cost exception, remaining about 10% above the no data-center average system cost even though its emissions and marginal-cost impacts are mitigated at 
+low coverage. CASO’s costs are related to 30 TWh less imports of cheap power from the northwest once data centers show up. 
+
+[Image 08: Regional coverage needed for sustained mitigation]
+Figure: /Users/david/Desktop/Todo/Hubs/temoa/figures/coverage_needed_nyup_excluding_2030_marginal_cost_5x5.png
+Match: exact file bytes (SHA-256)
+Source script: /Users/david/Desktop/Todo/Hubs/temoa/plot_coverage_needed_sustained_mitigation.py
+Data/source details: IMAGE 08 in register below.
+
+==============================================================================
+SLIDE 20
+==============================================================================
+
+3 pillars’ regional impacts highlight transmission changes and 
+
+[Image 08: Regional coverage needed for sustained mitigation]
+Figure: /Users/david/Desktop/Todo/Hubs/temoa/figures/coverage_needed_nyup_excluding_2030_marginal_cost_5x5.png
+Match: exact file bytes (SHA-256)
+Source script: /Users/david/Desktop/Todo/Hubs/temoa/plot_coverage_needed_sustained_mitigation.py
+Data/source details: IMAGE 08 in register below.
+
+==============================================================================
+SLIDE 21
+==============================================================================
+
+Conclusion
+Data center loads stand to impact public costs and emissions, among others. Three pillars requirements on half of data center load can return many costs to their no-data center projections. The level of 3 pillars requirements to mitigate all data center cost impacts varies regionally. In limited cases clean energy requirements on data centers can displace public clean energy build out or reduce imports, increasing prices and emissions in affected regions. Further analyses regarding water, noise, pollution and other impacts will inform what regulations can do for data center load and where.
+
+==============================================================================
+SLIDE 22
+==============================================================================
+
+Extra Slides
+
+==============================================================================
+SLIDE 23
+==============================================================================
+
+[Table; columns separated by |]
+Model numbers | Main source
+Base 26-zone system | Open Energy Outlook 2026 CONUS dataset, EIA's NEMS
+Technology costs | NREL ATB 2024 Moderate; E3 RECOST 2026 for gas/hydrogen turbines
+Wind and solar limits | PowerGenome Model Intercomparison Project archive
+Wind and solar curves | Vibrant Clean Energy
+Public electricity demand | NREL EFS, EIA AEO, Princeton REPEAT
+Data center demand | EPRI Powering Intelligence 2026 Medium; NREL Speed to Power allocation
+Existing transmission | PUDL/EIA Form 860M, June 2023
+Geothermal inputs | NREL ATB, Aljubran and Horne (2025), Augustine et al. (2022), Geothermal Data Repository 1732
+Figure results | Florez, Jaramillo, DeCarolis (2027, ideally)
+
+==============================================================================
+SLIDE 24
+==============================================================================
+
+•Data centers in 2040 add 150 GW of renewables, and 270 GW with 100% 3P
+•The 100% 3P mix is 490 GW solar, 300 GW wind, and 8 GW geothermal
+•3P data centers finance 48% of  renewables, nearly 70% of all solar
+
+
+[Image 09: Generation mix for unregulated data centers and 100% 3P]
+Figure: /Users/david/Desktop/Todo/Hubs/temoa/figures/generation_mix_data_centers_2027_2040.png
+Match: exact file bytes (SHA-256)
+Source script: /Users/david/Desktop/Todo/Hubs/temoa/plot_generation_mix_data_centers.py
+Data/source details: IMAGE 09 in register below.
+
+==============================================================================
+SLIDE 25
+==============================================================================
+
+[Image 09: Generation mix for unregulated data centers and 100% 3P]
+Figure: /Users/david/Desktop/Todo/Hubs/temoa/figures/generation_mix_data_centers_2027_2040.png
+Match: exact file bytes (SHA-256)
+Source script: /Users/david/Desktop/Todo/Hubs/temoa/plot_generation_mix_data_centers.py
+Data/source details: IMAGE 09 in register below.
+
+==============================================================================
+SLIDE 26
+==============================================================================
+
+[Image 10: Effective data center charge to mitigate bulk system cost increase]
+Figure: /Users/david/Desktop/Todo/Hubs/temoa/figures/elote_npvcost2040_effective_rate_fixconv.png
+Match: identical decoded RGBA pixels; file encoding differs
+Figure: /Users/david/Desktop/Todo/Hubs/temoa/figures/poster/elote_npvcost2040_effective_rate_fixconv.png
+Match: identical decoded RGBA pixels; file encoding differs
+Source script: /Users/david/Desktop/Todo/Hubs/temoa/plot_elote_npvcost2040_effective_rate.py
+Data/source details: IMAGE 10 in register below.
+
+==============================================================================
+SLIDE 27
+==============================================================================
+
+[Image 11: Energy balance in regions with increased CO2 after 100% 3P]
+Figure: /Users/david/Desktop/Todo/Hubs/temoa/figures/elote_co2_above_nodc_flows.png
+Match: exact file bytes (SHA-256)
+Source script: /Users/david/Desktop/Todo/Hubs/temoa/plot_elote_co2_above_nodc_flows.py
+Data/source details: IMAGE 11 in register below.
+
+==============================================================================
+SLIDE 28
+==============================================================================
+
+[Image 12: TREW week-14 hourly dispatch comparison]
+Figure: /Users/david/Desktop/Todo/Hubs/temoa/figures/elote_100pct_3p_vs_unregulated_hourly_TREW_wk14.png
+Match: exact file bytes (SHA-256)
+Source script: /Users/david/Desktop/Todo/Hubs/temoa/plot_elote_vs_unregulated_hourly.py
+Data/source details: IMAGE 12 in register below.
+
+==============================================================================
+SLIDE 29
+==============================================================================
+
+[Image 13: FRCC week-14 hourly dispatch comparison]
+Figure: /Users/david/Desktop/Todo/Hubs/temoa/figures/elote_100pct_3p_vs_unregulated_hourly_FRCC_wk14.png
+Match: exact file bytes (SHA-256)
+Source script: /Users/david/Desktop/Todo/Hubs/temoa/plot_elote_vs_unregulated_hourly.py
+Data/source details: IMAGE 13 in register below.
+
+==============================================================================
+SLIDE 30
+==============================================================================
+
+[Image 14: 2040 wind/solar resource caps and selected investment-cost bins]
+Figure: /Users/david/Desktop/Todo/Hubs/temoa/figures/elote_resource_caps_cost_bins_2040_geofacet.png
+Match: exact file bytes (SHA-256)
+Source script: /Users/david/Desktop/Todo/Hubs/temoa/plot_elote_resource_caps_cost_bins.py
+Data/source details: IMAGE 14 in register below.
+
+==============================================================================
+SLIDE 31
+==============================================================================
+
+[Image 15: First-year LCOE by technology, 2035 CONUS]
+Figure: /Users/david/Desktop/Todo/Hubs/temoa/figures/usaee_revised/image30.png
+Match: exact file bytes (SHA-256)
+Source script: /Users/david/Desktop/Todo/Hubs/temoa/plot_lcoe_2035.py
+Data/source details: IMAGE 15 in register below.
+
+==============================================================================
+SLIDE 32
+==============================================================================
+
+[Image 16: Texas calibrated grid, Temoa years as-is]
+Figure: /Users/david/Desktop/Todo/Hubs/temoa/figures/usaee_revised/image9.png
+Match: exact file bytes (SHA-256)
+Figure: /Users/david/Desktop/Todo/Hubs/temoa/figures/dcopf_texas_asis_baseline_vs_newbuild3p.png
+Match: identical decoded RGBA pixels; file encoding differs
+Source script: /Users/david/Desktop/Todo/Hubs/temoa/dc_opf/plot_stage0_years.py
+Data/source details: IMAGE 16 in register below.
+
+==============================================================================
+SLIDE 33
+==============================================================================
+
+[Image 17: Texas minimum line and transformer additions]
+Figure: /Users/david/Desktop/Todo/Hubs/temoa/figures/usaee_revised/image15.png
+Match: exact file bytes (SHA-256)
+Figure: /Users/david/Desktop/Todo/Hubs/temoa/figures/dcopf_texas_tep_baseline_vs_newbuild3p.png
+Match: identical decoded RGBA pixels; file encoding differs
+Source script: /Users/david/Desktop/Todo/Hubs/temoa/dc_opf/plot_tep_years.py
+Data/source details: IMAGE 17 in register below.
+
+==============================================================================
+SLIDE 34
+==============================================================================
+
+[Table; columns separated by |]
+Tech, Lifetime (yr) | Low / Capex $/kW | High / Capex $/kW | Fixed O&M / $/kW-yr | Var O&M / $/MWh | Fuel / $/MWh
+Utility solar, 30 | 830 | 1,800 | 16 |  | 
+Land wind, 30 | 1,200 | 3,500 | 27 |  | 
+Offshore wind, 30 | 3,700 | 8,000 | 75 |  | 
+Battery (8hr), 15 | 1,900 | 2,000 | 48 |  | 
+Hydro flash geo, 30 | 1,900 | 6,800 | 120 |  | 
+Gas CT (F-frame), 30 | 1,100 | 2,700 | 23 | 7 | 53
+Gas CC, 95% CCS, 30 | 2,700 | 3,600 | 47 | 9 | 37
+Nuclear, 40 | 7,500 | 14,000 | 160 | 3 | 5
+NF-EGS binary geo, 30 | 6,800 | 6,800 | 200 |  | 
+
+[Image 18: Lake, trees, and bench photograph]
+Figure in temoa folder: NOT LOCATED
+Data/source details: IMAGE 18 in register below.
+Exact embedded original: /Users/david/Desktop/Todo/Hubs/proposal/Temoa-3P-DataCenters-2026-12-1.pptx :: ppt/media/image18.jpg
+
+==============================================================================
+SLIDE 35
+==============================================================================
+
+Thank
+
+You
+
+[Image 18: Lake, trees, and bench photograph]
+Figure in temoa folder: NOT LOCATED
+Data/source details: IMAGE 18 in register below.
+Exact embedded original: /Users/david/Desktop/Todo/Hubs/proposal/Temoa-3P-DataCenters-2026-12-1.pptx :: ppt/media/image18.jpg
+
+==============================================================================
+IMAGE SOURCE REGISTER
+==============================================================================
+
+Reference inventory: /Users/david/Desktop/Todo/Hubs/temoa/PNG_INVENTORY.txt
+
+IMAGE 01 — Evergreen forest photograph
+Used on slides: 1
+PPTX ZIP member: ppt/media/image1.jpg
+Embedded SHA-256: 472cc4a3382b7c123ec562d212782fee2e814cf5cd8be1cca490c66450720d7e
+No matching file found in temoa/figures or the additional local Temoa image assets searched. Original photographer/source is not identified in the slide XML. No plotting script or model data applies.
+
+IMAGE 02 — Temoa logo
+Used on slides: 5
+PPTX ZIP member: ppt/media/image2.png
+Embedded SHA-256: d10573d33fcaae5787ca02e2e4da98bd2e7c244618052a910f25fbc1cb4f53eb
+No matching standalone file found in temoa/figures or the additional local Temoa image assets searched. No plotting script or model data applies.
+
+IMAGE 03 — Standing capacity by technology and scenario
+Used on slides: 7, 8
+PPTX ZIP member: ppt/media/image3.png
+Embedded SHA-256: 199e260f2b422e62e27a46b907d709612a439017cb106c140c583bde39cd1755
+Figure: /Users/david/Desktop/Todo/Hubs/temoa/figures/poster/elote_standing_capacity_bars_2040.png
+Match: identical decoded RGBA pixels; file encoding differs
+Source script: /Users/david/Desktop/Todo/Hubs/temoa/plot_elote_cap_gen_bars.py
+Data/input: /Users/david/Desktop/Todo/Hubs/temoa/output_files/papaya_lcoe_data/elote_cap_gen_bars.csv
+Data/input: /Users/david/Desktop/Todo/Hubs/temoa/output_files/lulo_no_dc_duals_3360h/conus_myopic_lulo_no_dc_duals.xlsx
+Data/input: /Users/david/Desktop/Todo/Hubs/temoa/output_files/lulo_geo_baseline_duals_3360h/conus_myopic_lulo_geo_baseline_duals.xlsx
+Data/input: /Users/david/Desktop/Todo/Hubs/temoa/output_files/papaya_v2_gas_cc_geo/conus_myopic_papaya_v2_gas_cc_geo.xlsx
+Regulated workbooks follow output_files/elote_pct{20,40,60,80,100}_fixconv_geo_3360h/elote_pct{coverage}_fixconv_geo_3360h.xlsx. The script reads Capacity_electricity and Activity_electricity; the poster subset is 20/40/60/80/100%.
+
+IMAGE 04 — Public vs Data Center Average Cost & CO2 by Scenario
+Used on slides: 9, 10, 11
+PPTX ZIP member: ppt/media/image4.png
+Embedded SHA-256: d10ffe8a9bdf1fbcb4a6203fdacd59d1d312382276bd6b05cfdcda8025a1ab63
+Figure: /Users/david/Desktop/Todo/Hubs/temoa/figures/elote_avgcost_summary_fixconv.png
+Match: related current version; NOT an exact image match
+Figure: /Users/david/Desktop/Todo/Hubs/temoa/figures/poster/elote_avgcost_summary_fixconv.png
+Match: related current version; NOT an exact image match
+Source script: /Users/david/Desktop/Todo/Hubs/temoa/plot_elote_avgcost_summary.py
+Source script: /Users/david/Desktop/Todo/Hubs/temoa/extract_elote_figdata.py
+Data/input: /Users/david/Desktop/Todo/Hubs/temoa/output_files/papaya_lcoe_data/elote_avgcost_summary_fixconv.csv
+Data/input: /Users/david/Desktop/Todo/Hubs/temoa/output_files/papaya_lcoe_data/elote_summary.csv
+Data/input: /Users/david/Desktop/Todo/Hubs/temoa/output_files/papaya_lcoe_data/newbuild_avgcost_summary.csv
+Data/input: /Users/david/Desktop/Todo/Hubs/temoa/output_files/papaya_lcoe_data/gas_avgcost_summary.csv
+Data/input: /Users/david/Desktop/Todo/Hubs/temoa/output_files/papaya_lcoe_data/elote_co2_periods.csv
+Data/input: /Users/david/Desktop/Todo/Hubs/temoa/three_pillars/papaya_v2_cost_emissions.csv
+VERSION DIFFERENCE: the embedded figure is an earlier version. The current figure files are related sources, not exact matches. The embedded chart title reads “Public vs Data Center Average Cost & CO₂ by Scenario”; the current script has a revised title identifying the fixed fleet/0.99 converter. Emissions data/annotations may also differ. Preserve the embedded image when reproducing this exact deck. Usage: python plot_elote_avgcost_summary.py fixconv. Upstream extraction reads run workbooks, output_cost.csv, input SQLite databases, and manzana/output_cost_dumps/*_truncation.csv; see extract_elote_figdata.py.
+
+IMAGE 05 — 2040 regional data center load map
+Used on slides: 12, 13
+PPTX ZIP member: ppt/media/image5.png
+Embedded SHA-256: 83f7630a74987f6492c854dec45cd86e4fbacac07a5bd9d95e4a9d2ac429eabc
+Figure: /Users/david/Desktop/Todo/Hubs/temoa/figures/conus_map_data_center_load_2040.png
+Match: exact file bytes (SHA-256)
+Figure: /Users/david/Desktop/Todo/Hubs/temoa/figures/conus_map_server_load_2040.png
+Match: exact file bytes (SHA-256)
+Figure: /Users/david/Desktop/Todo/Hubs/temoa/figures/usaee_revised/image17.png
+Match: exact file bytes (SHA-256)
+Source script: /Users/david/Desktop/Todo/Hubs/temoa/make_server_load_map_2040.py
+Data/input: /Users/david/Desktop/Todo/Hubs/temoa/v1-26z_conus_servers.sqlite
+Data/input: /Users/david/Desktop/Todo/Hubs/temoa/external/mip_26zone/conus_26z_latlon_simple.geojson
+Input forecast, not a solved output. Database tables DEMAND_SERVERS and DEMAND_ELC; period 2040. The legacy server-load filename is an identical alias.
+
+IMAGE 06 — Regional public average system cost change, no data centers to 100% 3P
+Used on slides: 14, 15
+PPTX ZIP member: ppt/media/image6.png
+Embedded SHA-256: 47e44115f08ad16a8e137e86f8eb5e91cae1fb222e21d3ccb71767815daedb4e
+Figure: /Users/david/Desktop/Todo/Hubs/temoa/figures/elote_avgcost_delta_noservers_vs_regulated_map.png
+Match: exact file bytes (SHA-256)
+Source script: /Users/david/Desktop/Todo/Hubs/temoa/plot_elote_avgcost_delta_maps.py
+Data/input: /Users/david/Desktop/Todo/Hubs/temoa/output_files/papaya_lcoe_data/elote_avgcost_delta_noservers_vs_regulated.csv
+Data/input: /Users/david/Desktop/Todo/Hubs/temoa/output_files/lulo_no_dc_duals_3360h/conus_myopic_lulo_no_dc_duals.xlsx
+Data/input: /Users/david/Desktop/Todo/Hubs/temoa/output_files/elote_pct100_fixconv_geo_3360h/elote_pct100_fixconv_geo_3360h.xlsx
+Data/input: /Users/david/Desktop/Todo/Hubs/temoa/manzana/conus_lulo_no_dc_duals_truncation.csv
+Data/input: /Users/david/Desktop/Todo/Hubs/temoa/manzana/output_cost_dumps/elote_pct100_fixconv_geo_3360h_truncation.csv
+Data/input: /Users/david/Desktop/Todo/Hubs/temoa/external/mip_26zone/conus_26z_latlon_simple.geojson
+Usage: python plot_elote_avgcost_delta_maps.py noservers. Public-grid Costs/Activity_distribution with capex truncation correction. No electricity import/export settlement. See script RUNS and noservers branch.
+
+IMAGE 07 — Average annual public CO2 change, 100% 3P minus no data centers
+Used on slides: 16, 17
+PPTX ZIP member: ppt/media/image7.png
+Embedded SHA-256: 1e62a5a499d88087ba491d7ecfea990374cb67f9f3f1e1b191f03098bd3d9002
+Figure: /Users/david/Desktop/Todo/Hubs/temoa/figures/elote_100pct_3p_fixed_fleet_public_co2_delta_average_2027_2044.png
+Match: exact file bytes (SHA-256)
+Figure: /Users/david/Desktop/Todo/Hubs/temoa/figures/data_center_100pct_3p_public_co2_delta_average_2027_2044.png
+Match: exact file bytes (SHA-256)
+Figure: /Users/david/Desktop/Todo/Hubs/temoa/figures/usaee_revised/image23_average_annual.png
+Match: exact file bytes (SHA-256)
+Source script: /Users/david/Desktop/Todo/Hubs/temoa/plot_3p_average_annual_co2_map.py
+Data/input: /Users/david/Desktop/Todo/Hubs/temoa/output_files/lulo_no_dc_duals_3360h/conus_myopic_lulo_no_dc_duals.xlsx
+Data/input: /Users/david/Desktop/Todo/Hubs/temoa/output_files/elote_pct100_fixconv_geo_3360h/elote_pct100_fixconv_geo_3360h.xlsx
+Data/input: /Users/david/Desktop/Todo/Hubs/temoa/external/mip_26zone/conus_26z_latlon_simple.geojson
+Emissions sheets; period-duration weights 3/5/5/5 for 2027–2044; NYCW excluded. PROVENANCE DISCREPANCY: slide 16 text retains the earlier papaya free-fleet claims (-41.1 Mt/yr, -740 Mt cumulative, three positive regions), but the embedded map exactly matches the superseding Elote fixed-fleet/0.99-converter figure. PNG_INVENTORY.txt line 1305 documents the replacement as -9.3 Mt/yr and -167 Mt cumulative. The transcript intentionally retains the slide wording; it does not validate those claims.
+
+IMAGE 08 — Regional coverage needed for sustained mitigation
+Used on slides: 18, 19, 20
+PPTX ZIP member: ppt/media/image8.png
+Embedded SHA-256: d416348c7975d06e934966f18ed02559029423d558d5b002842729c923997825
+Figure: /Users/david/Desktop/Todo/Hubs/temoa/figures/coverage_needed_nyup_excluding_2030_marginal_cost_5x5.png
+Match: exact file bytes (SHA-256)
+Source script: /Users/david/Desktop/Todo/Hubs/temoa/plot_coverage_needed_sustained_mitigation.py
+Source script: /Users/david/Desktop/Todo/Hubs/temoa/plot_elote_coverage_needed_geofacet.py
+Source script: /Users/david/Desktop/Todo/Hubs/temoa/extract_elote_coverage_needed.py
+Data/input: /Users/david/Desktop/Todo/Hubs/temoa/output_files/papaya_lcoe_data/elote_coverage_needed_data.csv
+Data/input: /Users/david/Desktop/Todo/Hubs/temoa/output_files/coverage_needed_nyup_excluding_2030_marginal_cost.csv
+Usage: python plot_coverage_needed_sustained_mitigation.py --nyup-mc exclude2030. Coverage points 10/20/30/40/60/80/90/100%; sustained mitigation must hold at all higher tested levels. NYUP marginal cost excludes 2030–2034 and reweights remaining years 3:5:5. The extractor lists source run workbooks, commodity_duals.csv[.gz], input SQLite databases, and capex truncation files. PNG_INVENTORY.txt line 1315 records the definitions.
+
+IMAGE 09 — Generation mix for unregulated data centers and 100% 3P
+Used on slides: 24, 25
+PPTX ZIP member: ppt/media/image9.png
+Embedded SHA-256: ed90ca3e2e5827583d4d88c492313dc2a0f7e140a0aa5ed0b39e87e3d6ac25af
+Figure: /Users/david/Desktop/Todo/Hubs/temoa/figures/generation_mix_data_centers_2027_2040.png
+Match: exact file bytes (SHA-256)
+Source script: /Users/david/Desktop/Todo/Hubs/temoa/plot_generation_mix_data_centers.py
+Source script: /Users/david/Desktop/Todo/Hubs/temoa/extract_newbuild_gen_cap_bars.py
+Data/input: /Users/david/Desktop/Todo/Hubs/temoa/output_files/papaya_lcoe_data/generation_mix_data_centers_2027_2040.csv
+Data/input: /Users/david/Desktop/Todo/Hubs/temoa/output_files/papaya_lcoe_data/newbuild_gen_cap_bars.csv
+Data/input: /Users/david/Desktop/Todo/Hubs/temoa/output_files/lulo_geo_baseline_duals_3360h/conus_myopic_lulo_geo_baseline_duals.xlsx
+Data/input: /Users/david/Desktop/Todo/Hubs/temoa/output_files/papaya_v3_pct100_geo/conus_myopic_papaya_v3_pct100_geo.xlsx
+Data/input: /Users/david/Desktop/Todo/Hubs/temoa/three_pillars/conus_26z_lychee_3360h.sqlite
+Baseline workbook Activity_electricity; 100% 3P category extract; DEMAND_SERVERS for load. Battery discharge is a separate marker. The extract script documents the papaya-v3 geo source and the legacy non-geo option.
+
+IMAGE 10 — Effective data center charge to mitigate bulk system cost increase
+Used on slides: 26
+PPTX ZIP member: ppt/media/image10.png
+Embedded SHA-256: 13d166ad0259e9a19e91e3caf501f9968cf428bbbd098542c2ed6d01747aa7b7
+Figure: /Users/david/Desktop/Todo/Hubs/temoa/figures/elote_npvcost2040_effective_rate_fixconv.png
+Match: identical decoded RGBA pixels; file encoding differs
+Figure: /Users/david/Desktop/Todo/Hubs/temoa/figures/poster/elote_npvcost2040_effective_rate_fixconv.png
+Match: identical decoded RGBA pixels; file encoding differs
+Source script: /Users/david/Desktop/Todo/Hubs/temoa/plot_elote_npvcost2040_effective_rate.py
+Source script: /Users/david/Desktop/Todo/Hubs/temoa/plot_npvcost2040_effective_rate.py
+Source script: /Users/david/Desktop/Todo/Hubs/temoa/extract_elote_figdata.py
+Data/input: /Users/david/Desktop/Todo/Hubs/temoa/output_files/papaya_lcoe_data/elote_npvcost2040_effective_rate_fixconv_values.csv
+Data/input: /Users/david/Desktop/Todo/Hubs/temoa/output_files/papaya_lcoe_data/elote_summary.csv
+Data/input: /Users/david/Desktop/Todo/Hubs/temoa/output_files/papaya_lcoe_data/npvcost2040_effective_rate_gas_options_values.csv
+Data/input: /Users/david/Desktop/Todo/Hubs/temoa/three_pillars/conus_26z_papaya_v2_gas_ct_3360h.sqlite
+Usage: python plot_elote_npvcost2040_effective_rate.py fixconv. No-data-center, unregulated, and gas reference values come from the reference CSV; covered scenarios from elote_summary.csv. The imported helper loads discounted data center demand from the input database.
+
+IMAGE 11 — Energy balance in regions with increased CO2 after 100% 3P
+Used on slides: 27
+PPTX ZIP member: ppt/media/image11.png
+Embedded SHA-256: ce07b1c5a859d66762c321775d8bcc33090247becb136975b1cca9628a633b1b
+Figure: /Users/david/Desktop/Todo/Hubs/temoa/figures/elote_co2_above_nodc_flows.png
+Match: exact file bytes (SHA-256)
+Source script: /Users/david/Desktop/Todo/Hubs/temoa/plot_elote_co2_above_nodc_flows.py
+Data/input: /Users/david/Desktop/Todo/Hubs/temoa/output_files/papaya_lcoe_data/elote_co2_above_nodc_flows.csv
+Data/input: /Users/david/Desktop/Todo/Hubs/temoa/output_files/papaya_lcoe_data/elote_co2_above_nodc_flows_allperiod_avg.csv
+Data/input: /Users/david/Desktop/Todo/Hubs/temoa/output_files/lulo_no_dc_duals_3360h/conus_myopic_lulo_no_dc_duals.xlsx
+Data/input: /Users/david/Desktop/Todo/Hubs/temoa/output_files/elote_pct100_fixconv_geo_3360h/elote_pct100_fixconv_geo_3360h.xlsx
+Data/input: /Users/david/Desktop/Todo/Hubs/temoa/three_pillars/conus_26z_elote_pct100_conv_template_geo_3360h.sqlite
+Workbook sheets Activity_electricity, Activity_transmission, Emissions; transmission efficiency from the converter template DB. Duration-weighted 2027–2044. Inventory lines 1297 and 1307 describe the source and update.
+
+IMAGE 12 — TREW week-14 hourly dispatch comparison
+Used on slides: 28
+PPTX ZIP member: ppt/media/image12.png
+Embedded SHA-256: 63fca53b3fbc35bf297f04dfa1eb6b05efba4373faa91ac00432258c499ad3f1
+Figure: /Users/david/Desktop/Todo/Hubs/temoa/figures/elote_100pct_3p_vs_unregulated_hourly_TREW_wk14.png
+Match: exact file bytes (SHA-256)
+Source script: /Users/david/Desktop/Todo/Hubs/temoa/plot_elote_vs_unregulated_hourly.py
+Data/input: /Users/david/Desktop/Todo/Hubs/temoa/output_files/elote_vs_unregulated_hourly/profiles.csv
+Data/input: /Users/david/Desktop/Todo/Hubs/temoa/output_files/baseline_vs_newbuild_hourly/profiles.csv
+Data/input: /Users/david/Desktop/Todo/Hubs/temoa/output_files/elote_pct100_fixconv_geo_3360h/dispatch_flow_out.csv.gz
+Baseline profiles reused from the baseline cache; Elote profiles extracted from compressed fixed-fleet dispatch. Filtered to TREW, week 14.
+
+IMAGE 13 — FRCC week-14 hourly dispatch comparison
+Used on slides: 29
+PPTX ZIP member: ppt/media/image13.png
+Embedded SHA-256: 2d220559cd5d214fcbf506c0f3abc7b5523afe7e119278aa3cdd9caf0a16e1dd
+Figure: /Users/david/Desktop/Todo/Hubs/temoa/figures/elote_100pct_3p_vs_unregulated_hourly_FRCC_wk14.png
+Match: exact file bytes (SHA-256)
+Source script: /Users/david/Desktop/Todo/Hubs/temoa/plot_elote_vs_unregulated_hourly.py
+Data/input: /Users/david/Desktop/Todo/Hubs/temoa/output_files/elote_vs_unregulated_hourly/profiles.csv
+Data/input: /Users/david/Desktop/Todo/Hubs/temoa/output_files/baseline_vs_newbuild_hourly/profiles.csv
+Data/input: /Users/david/Desktop/Todo/Hubs/temoa/output_files/elote_pct100_fixconv_geo_3360h/dispatch_flow_out.csv.gz
+Same source chain as image 12; filtered to FRCC, week 14.
+
+IMAGE 14 — 2040 wind/solar resource caps and selected investment-cost bins
+Used on slides: 30
+PPTX ZIP member: ppt/media/image14.png
+Embedded SHA-256: 016a4537c64ca80f01000c94f56e54318b5ebc963f38dc11cc8ec100def63adf
+Figure: /Users/david/Desktop/Todo/Hubs/temoa/figures/elote_resource_caps_cost_bins_2040_geofacet.png
+Match: exact file bytes (SHA-256)
+Source script: /Users/david/Desktop/Todo/Hubs/temoa/plot_elote_resource_caps_cost_bins.py
+Data/input: /Users/david/Desktop/Todo/Hubs/temoa/output_files/elote_resource_caps_cost_bins_2040.csv
+Data/input: /Users/david/Desktop/Todo/Hubs/temoa/three_pillars/conus_26z_elote_pct100_conv_template_geo_3360h.sqlite
+Data/input: /Users/david/Desktop/Todo/Hubs/davidlikeslearning.github.io/data/elote-regions.csv
+The plotting script explicitly reads the sibling dashboard CSV and the 100% 3P converter-template database (including limit_capacity). The dashboard CSV path is outside the temoa repository but is included because it is an actual input.
+
+IMAGE 15 — First-year LCOE by technology, 2035 CONUS
+Used on slides: 31
+PPTX ZIP member: ppt/media/image15.png
+Embedded SHA-256: 63a86c2b89f8687c8d30d7f99aea752de7c834579d94335ff9b42fc32abc9da9
+Figure: /Users/david/Desktop/Todo/Hubs/temoa/figures/usaee_revised/image30.png
+Match: exact file bytes (SHA-256)
+Source script: /Users/david/Desktop/Todo/Hubs/temoa/plot_lcoe_2035.py
+Source script: /Users/david/Desktop/Todo/Hubs/temoa/papaya_lcoe_fuel.py
+Source script: /Users/david/Desktop/Todo/Hubs/temoa/first_year_lcoe.py
+Data/input: /Users/david/Desktop/Todo/Hubs/temoa/v1-26z_conus_servers.sqlite
+Exact archived slide image is the usaee_revised file. Related current figure: figures/lcoe_2035_by_tech.png, which differs in pixels/wording. plot_lcoe_2035.py is the identifiable source for this chart family; the exact historical revision that generated image30.png was not established. Input-parameter screening LCOE, not solved model dispatch. first_year_lcoe.py is a related calculation helper, not the plotting entry point.
+
+IMAGE 16 — Texas calibrated grid, Temoa years as-is
+Used on slides: 32
+PPTX ZIP member: ppt/media/image16.png
+Embedded SHA-256: 63e5d61c14a771e35e768cd6dc937df21dbdd3b0bd696f27728d335baadda416
+Figure: /Users/david/Desktop/Todo/Hubs/temoa/figures/usaee_revised/image9.png
+Match: exact file bytes (SHA-256)
+Figure: /Users/david/Desktop/Todo/Hubs/temoa/figures/dcopf_texas_asis_baseline_vs_newbuild3p.png
+Match: identical decoded RGBA pixels; file encoding differs
+Source script: /Users/david/Desktop/Todo/Hubs/temoa/dc_opf/plot_stage0_years.py
+Source script: /Users/david/Desktop/Todo/Hubs/temoa/dc_opf/summarize_stage0.py
+Source script: /Users/david/Desktop/Todo/Hubs/temoa/dc_opf/eval_calib_grid.py
+Data/input: /Users/david/Desktop/Todo/Hubs/temoa/dc_opf/results/tx_stage0_summary.csv
+Data/input: /Users/david/Desktop/Todo/Hubs/temoa/dc_opf/results/tx_calib2025_eval.csv
+Data/input: /Users/david/Desktop/Todo/Hubs/temoa/dc_opf/data/tx_grid_2025_hybrid.csv
+Summary tags base_cal2025h and nb3p_cal2025h. Underlying Temoa runs: lulo_geo_baseline_duals_3360h and papaya_v3_pct100_geo. See dc_opf/TEXAS_YEARS_PLAN.md and PNG_INVENTORY.txt lines 1228–1235 for calibration and experiment limitations. DC in dc_opf means direct-current power flow.
+
+IMAGE 17 — Texas minimum line and transformer additions
+Used on slides: 33
+PPTX ZIP member: ppt/media/image17.png
+Embedded SHA-256: a8e3068d8d50d48f9601c76c407d3530f316f0020736c348cb9063d8e30465b9
+Figure: /Users/david/Desktop/Todo/Hubs/temoa/figures/usaee_revised/image15.png
+Match: exact file bytes (SHA-256)
+Figure: /Users/david/Desktop/Todo/Hubs/temoa/figures/dcopf_texas_tep_baseline_vs_newbuild3p.png
+Match: identical decoded RGBA pixels; file encoding differs
+Source script: /Users/david/Desktop/Todo/Hubs/temoa/dc_opf/plot_tep_years.py
+Source script: /Users/david/Desktop/Todo/Hubs/temoa/dc_opf/tx_dcopf_stage.py
+Source script: /Users/david/Desktop/Todo/Hubs/temoa/dc_opf/eval_calib_grid.py
+Data/input: /Users/david/Desktop/Todo/Hubs/temoa/dc_opf/results/tx_stage_additions_summary.csv
+Data/input: /Users/david/Desktop/Todo/Hubs/temoa/dc_opf/results/tx_stageA_summary.csv
+Data/input: /Users/david/Desktop/Todo/Hubs/temoa/dc_opf/results/tx_calib2025_eval.csv
+Data/input: /Users/david/Desktop/Todo/Hubs/temoa/dc_opf/STATUS_2026-10-09.md
+Calibration additions and GW-mile constants are documented in STATUS_2026-10-09.md section 3.2. Inventory lines 1237–1239 record version updates and that seven of eight stages reached the iteration limit. The exact archived image and current named figure have identical pixels.
+
+IMAGE 18 — Lake, trees, and bench photograph
+Used on slides: 34, 35
+PPTX ZIP member: ppt/media/image18.jpg
+Embedded SHA-256: 9546e55497849bcd43da6cd217846d8fd2969cab40a86d29e8ba22f9840b0660
+No matching file found in temoa/figures or the additional local Temoa image assets searched. Original photographer/source is not identified in the slide XML. No plotting script or model data applies.
+

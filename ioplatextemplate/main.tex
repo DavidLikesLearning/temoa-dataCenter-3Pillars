@@ -24,104 +24,144 @@
 \keywords{energy modeling, grid planning, data centers, emissions, }
 
 \begin{abstract}
-Data centers may add gigawatts of load to the US grid in the coming years. New generation will be necessary to feed their servers and cooling. The type of generation that grid regulators and industry actors decide to build will impact the nation's grid reliability, public electricity costs, and national emissions. We model possible grid futures exploring `three pillars' regulation that would require data center loads to be met with renewable energy that is (1) additional, (2) hourly-matched, and (3) deliverable. Additional scenarios also explore partial regulation of data centers and uncertainties in future demand, electricity prices, and grid development. These simulations find higher local energy prices and emissions without regulation supporting renewable generation to supply data center loads. If properly regulated, server load growth over future decades can add valuable resiliency to the grid and keep its electricity affordable to all. 
+Data centers may add gigawatts of load to the US grid in the coming years. New generation will be necessary to feed their data centers and cooling. The type of generation that grid regulators and industry actors decide to build will impact the nation's grid reliability, public electricity costs, and national emissions. We model possible grid futures exploring `three pillars' regulation that would require data center loads to be met with renewable energy that is (1) additional, (2) hourly-matched, and (3) deliverable. Additional scenarios also explore partial regulation of data centers and uncertainties in future demand, electricity prices, and grid development. These simulations find higher local energy prices and emissions without regulation supporting renewable generation to supply data center loads. If properly regulated, data center load growth over future decades can add valuable resiliency to the grid and keep its electricity affordable to all. 
 \end{abstract}
 
 \section{Introduction}
-Data center loads made up about 1\% of global energy use Cite[masanet,2020] and 2\% of US energy use in 2020 Cite [Shehabi, 2024]. By 2024, these servers consumed almost 5\% of US electricity generation Cite [Shehabi]. The US Energy Information Agency (EIA) estimates they'll consume between 8\% and 10\% of US Electricity in 2050 Cite [EIA 2026]. This large electric load requires large infrastructure investments. Industry reports see 40\% higher annual utility investments in 2026 compared to 2020 Cite [EEI 2025], with server's exponential growth in a time of grid stress as one reason. In the last PJM capacity auction, new server loads have comprised 40\% of the total cost, and the capacity auction fell 6 GW short of their reliability goal Cite [Holand, 2026]. On the ground, data center perception struggles as about \$130B across 75 projects  have been blocked or delayed in 2026 Cite [data center watch, 2026], and dozens of municipalities across various states have passed bans on new data center construction Cite [Route Fifty, 2026]. AI does has some benefits, from Alpha Fold Cite [Abramson, 2024; Nobel Prize, 2024] to improved grid optimization Cite [Baker, 2025; Owerko, 2020]. Nevertheless, since data centers impact the grid, environment, and the lives around these systems, regulation can prevent server growth from ``moving too fast, and breaking things". 
+Data center loads made up about 1\% of global energy use \cite{masanet_recalibrating_2020} and 2\% of US energy use in 2020 \cite{shehabi_2024_2024}. By 2024, these data centers consumed almost 5\% of US electricity generation \cite{shehabi_2024_2024}. The US Energy Information Agency (EIA) estimates they'll consume between 8\% and 10\% of US Electricity in 2050 \cite{us_eia_annual_2026}. This large electric load requires large infrastructure investments. Industry reports see 40\% higher annual utility investments in 2026 compared to 2020 \cite{edison_electric_institute_strengthening_2025}, with data center's exponential growth in a time of grid stress as one reason. In the last PJM capacity auction, new data center loads have comprised 40\% of the total cost, and the capacity auction fell 6 GW short of their reliability goal \cite{ethan_howland_data_2026}. On the ground, data center perception struggles as about \$130B across 75 projects  have been blocked or delayed in 2026 \cite{noauthor_data_nodate}, and dozens of municipalities across various states have passed bans on new data center construction \cite{teale_many_2026}. AI does have some benefits, from Alpha Fold \cite{abramson_accurate_2024,noauthor_nobel_nodate} to improved grid optimization \cite{baker_ai-driven_nodate,owerko_optimal_2020}. Nevertheless, since data centers impact the grid, environment, and the lives around these systems, regulation can prevent data center growth from ``moving too fast, and breaking things". 
 
-One method of regulation may be the three pillars. Deployed in the US,  Europe, and partially in Canda, for regulating and alloting tax credits to green hydrogen Cite [Federal Register, 2025; EUR-lex, 2023; Bartlett, 2024]. There's international academic literature already exploring why each of the three pillars is needed to control emissions of electrolytic hydrogen Cite [Ricks, 2023; Zeyen, 2024]. Server grid siting Cite [Vabson, 2026], regulation Cite [Park, 2026; Senga, 2026], emissions Cite [Johnson, 2026] and derived health impacts have also been explored in academic literature Cite [Mueller, 2026]. Moreover, regulators have already mobilized to regulate server loads. E3 notes dozens of large load tariffs in response to server loads weighting down the public grid Cite [Beer, 2026], the Ratepayer Protection Act passed the U.S. House of Representatives this September Cite [Howland, 2026 (2)], and various industry, and regulatory, actors are currently exploring how to manage these new sizeable data center loads Cite [Viswanath, 2026].
+One method of regulation may be the three pillars. Deployed in the US,  Europe, and partially in Canda, for regulating and alloting tax credits to green hydrogen \cite{us_department_of_the_treasury_internal_revenue_service_credit_2025,european_union_commission_2024,sam_bartlett_three_2024}. There's international academic literature already exploring why each of the three pillars is needed to control emissions of electrolytic hydrogen \cite{ricks_minimizing_2023,zeyen_temporal_2024}. data center grid siting \cite{vabson_optimal_2026}, regulation \cite{park_when_2026,senga_flexible_2026}, emissions \cite{johnson_power_2026} and derived health impacts have also been explored in academic literature \cite{muller_measuring_2026}. Moreover, regulators have already mobilized to regulate data center loads. E3 notes dozens of large load tariffs in response to data center loads weighting down the public grid \cite{linus_beer_understanding_2026}, the Ratepayer Protection Act passed the U.S. House of Representatives this September \cite{noauthor_house_nodate}, and various industry, and regulatory, actors are currently exploring how to manage these new sizeable data center loads \cite{viswanath_state_2026}.
 
-Our contribution is evaluating a number of regulatory policies for the regulation of new server loads. To the best of our knowledge, we are the first work to evaluate policy impacts on server load adoption throughout the continuous US. We do this at an hourly resolution and for 26 regions defined by ISO/RTO boundaries and NERC assessment areas. We produce national and per-region estimates for costs, emissions, capacity expansion and generation profile impacts of explored policies. We do this at various 'coverage' levels. These are the percents of server load under three pillars regulation to procure renewable energy.
+Our contribution is evaluating a number of regulatory policies for the regulation of new data center loads. To the best of our knowledge, we are the first work to evaluate policy impacts on data center load adoption throughout the continuous US. We do this at an hourly resolution and for 26 regions defined by ISO/RTO boundaries and NERC assessment areas. We produce national and per-region estimates for costs, emissions, capacity expansion and generation profile impacts of explored policies. We do this at various `coverage' levels. These are the percents of data center load under three pillars regulation to procure renewable energy.
 
 
 \section{Results}
-% Earlier notes: Lower LMPs with renewables, less pollution deaths too. higher capex maybe. batteries help out. sensitivity analysis needed in projected demand and costs of fuel and generators.
 
-All results are New-Build 3P on the CONUS 26-zone model (3,360 hourly slices per year, myopic over 2027--2040), solved with the two-step method in Methods, at coverage 10--100\% of each zone's hourly server load. Present-value costs are discounted to 2027 at 2\% annually and corrected for myopic capital-cost truncation (SI); NYCW's server side is excluded throughout.
+We compare electricity-system outcomes without data centers, with unregulated data center demand, and with three-pillars clean electricity requirements applied to a fraction of each region's hourly data center load. Coverage denotes this required fraction; the completed policy cases test 10, 20, 30, 40, 60, 80, 90, and 100\%, with selected figures displaying the 20-percentage-point subset. The following results distinguish outcomes in the final modeled year, 2040, from annual averages over the represented years 2027--2044; costs and electricity used to calculate average system costs are discounted to 2027 at 2\% annually.
 
+\subsection{Clean procurement expands renewable generation and storage capacity}
 
-\subsection{Generation}
+Standing generation and storage capacity rises from about 1.27~TW in 2027 to 1.84~TW in 2040 without data centers, 2.02~TW with unregulated data centers, and 2.23~TW with full three-pillars coverage (figure~\ref{fig:capacity}). These totals correspond to growth of approximately 45, 59, and 76\%, respectively, relative to the 2027 fleet. Relative to unregulated data centers, full coverage adds approximately 135~GW of solar and 104~GW of battery capacity, while wind capacity falls by about 19~GW and natural-gas capacity by about 11~GW; battery capacity consequently increases by about 79\%.
 
-\begin{figure}[htbp]
+\begin{figure}[p]
 \centering
-\includegraphics[width=\linewidth]{newbuild3p_generation_bars_2040.png}
-\caption{National 2040 generation by source (TWh), with the server fleet fixed and the converter on. Hatched segments are built for servers; green squares are battery discharge (not stacked) and diamonds are server demand.}
-\label{fig:generation}
+\includegraphics[width=\linewidth]{figures/results/standing_capacity_2040.png}
+\caption{National standing generation and storage capacity in 2027 and 2040 across demand and procurement scenarios. Hatched segments identify capacity built for data centers, and the diamond marks their average power demand; CC denotes the combined-cycle natural-gas comparison.}
+\label{fig:capacity}
 \end{figure}
 
-Total 2040 generation barely moves with coverage (6,703~TWh unregulated, 6,727~TWh at 100\%), but server-built solar and wind grow while public solar and gas shrink (figure~\ref{fig:generation}). Battery discharge rises from 228~TWh with unregulated servers to 416~TWh at 100\% coverage. We can also see that even without servers, and specially if they do rech their projected loads, the 2040 grid will require at least 33\% of present day generation.
+\subsection{Public average costs fall as procurement requirements increase}
 
-\subsection{Coverage needed by zone}
+Unregulated data centers raise the national public average system cost from approximately \$37.8 to \$42.1/MWh, an increase of about 11\% (figure~\ref{fig:avgcostsummary}). Increasing coverage to 60\% brings this cost close to the no-data-center benchmark, at \$38.1/MWh, and 80\% is the first tested level below it; full coverage lowers it to \$35.8/MWh. Full coverage therefore reduces public average system cost by approximately 15\% relative to unregulated data centers and by 5\% relative to the no-data-center case.
 
-\begin{figure}[htbp]
+Data center average system cost increases from approximately \$53/MWh at 20\% coverage to \$106/MWh at full coverage. The 20\% case is slightly below the combined-cycle gas comparison of \$55/MWh, whereas higher coverage increasingly shifts procurement costs to data centers. These modeled cost allocations describe average system costs under the assumed payment arrangement, rather than observed retail tariffs.
+
+National annual-average CO$_2$ emissions over 2027--2044 rise from approximately 1.59~Gt/year without data centers to 1.71~Gt/year without procurement requirements. Full coverage lowers the annual average to 1.58~Gt/year, about 7\% below the unregulated case and slightly below the no-data-center benchmark. This annual-average result does not imply that emissions return to the benchmark in every modeled year.
+
+\begin{figure}[p]
 \centering
-\includegraphics[width=\linewidth]{newbuild3p_coverage_needed_geofacet.png}
-\caption{Lowest tested coverage at which each zone's public grid is at or below the no-servers case, for average CO$_2$ and marginal cost (2027--2044) and average present cost (2027--2040). Tested levels are 10, 20, 30, 40, 60, 80, 90 and 100\%, so a bar at 60 means 41--60\%; hatched bars with a cross are not mitigated by 100\%.}
-\label{fig:geofacet}
-\end{figure}
-
-By 100\% coverage the public grid is at or below the no-servers case in 23 of 25 zones for average cost, 22 for marginal cost and 17 for CO$_2$ (figure~\ref{fig:geofacet}). Average cost is mitigated at $\leq 10\%$ in ten zones, while CO$_2$ and marginal cost mostly need 60--100\%.
-
-\subsection{System cost and emissions}
-
-\begin{figure}[htbp]
-\centering
-\includegraphics[width=\linewidth]{newbuild3p_npvcost2040_effective_rate.png}
-\caption{Top: present-value system cost to 2040, labelled with the flat \$/MWh rate on all server load that recovers the cost above the no-servers case. Bottom: 2040 national CO$_2$ relative to no servers; the gas CT and CC points serve 100\% of server load with new gas plants (no geothermal).}
-\label{fig:npvcost}
-\end{figure}
-
-Unregulated servers raise present-value system cost from \$2.80T to \$3.12T (\$43/MWh of server load), and coverage raises it further to \$3.43T (\$85/MWh) at 100\% (figure~\ref{fig:npvcost}). The 2040 CO$_2$ excess over no servers falls from +96~Mt/yr unregulated to +21~Mt/yr at 100\%, against +175 (gas CC) and +301~Mt/yr (gas CT).
-
-\subsection{Who pays: public and server average cost}
-
-\begin{figure}[htbp]
-\centering
-\includegraphics[width=\linewidth]{newbuild3p_avgcost_summary.png}
-\caption{Public-side and server-side present-value average cost (2027--2040, \$/MWh), with the server fleet fixed and the converter on. Server cost is blended (covered MWh at the carve-out cost plus uncovered MWh at that run's public rate); gas CC and CT are separate runs that serve 100\% of server load with new gas, with server fuel charged to the servers.}
+\includegraphics[width=\linewidth]{figures/results/national_average_cost_and_emissions.png}
+\caption{Public and data center average system costs across procurement scenarios, with national annual-average CO$_2$ emissions over 2027--2044. Data center costs combine covered and uncovered electricity, while CC and CT denote separate combined-cycle and combustion-turbine natural-gas comparisons.}
 \label{fig:avgcostsummary}
 \end{figure}
 
-Unregulated servers raise the public average cost from \$38 to \$42/MWh, and coverage brings it back to the no-servers level by about 60\% and down to \$36/MWh at 100\% (figure~\ref{fig:avgcostsummary}). The server side pays more as coverage rises, from \$48/MWh at 10\% to \$106/MWh at 100\%, against \$55 (gas CC) and \$78/MWh (gas CT).
+\subsection{Total system costs increase despite lower public average costs}
 
-\begin{figure}[htbp]
+Total discounted system cost increases from approximately \$2.80~trillion without data centers to \$3.12~trillion with unregulated demand and \$3.43~trillion with full three-pillars coverage (figure~\ref{fig:npvcost}). Spreading the additional system cost above the no-data-center case over discounted data center electricity implies a flat charge of approximately \$43/MWh without requirements and \$85/MWh at full coverage. This incremental system-cost recovery charge differs from the data center average cost in figure~\ref{fig:avgcostsummary}, which follows the assumed allocation of procurement costs.
+
+In 2040, unregulated data centers increase national CO$_2$ emissions by approximately 96~Mt/year relative to the no-data-center case. Full coverage reduces this excess to approximately 21~Mt/year, compared with 175~Mt/year for combined-cycle gas and 301~Mt/year for combustion turbines. Thus, although full coverage brings annual-average emissions below the benchmark, a positive emissions gap remains in 2040.
+
+\begin{figure}[p]
 \centering
-\includegraphics[width=\linewidth]{newbuild3p_avgcost_change_map.png}
-\caption{Change in each zone's public average cost (2027--2040, \$/MWh, present value) at 100\% coverage, server fleet fixed and converter on, relative to no servers. NYCW is excluded.}
+\includegraphics[width=\linewidth]{figures/results/system_cost_and_effective_charge.png}
+\caption{Discounted total system cost across demand and procurement scenarios. Labels give the flat charge per MWh of data center electricity that recovers each scenario's additional system cost relative to the no-data-center case.}
+\label{fig:npvcost}
+\end{figure}
+
+\subsection{Regional benefits and remaining impacts differ}
+
+Projected data center electricity demand is unevenly distributed across regions (figure~\ref{fig:loadmap}). PJMD has the largest individual regional load in the map, about 185~TWh in 2040, while TREW has about 37~TWh; data centers account for approximately 56\% and 60\% of total regional demand, respectively. Regions with smaller absolute data center loads can still have substantial demand shares, so absolute demand alone does not characterize regional exposure.
+
+\begin{figure}[p]
+\centering
+\includegraphics[width=\linewidth]{figures/results/regional_data_center_load_2040.png}
+\caption{Projected regional data center electricity demand in 2040, in TWh/year. Parentheses show data centers' shares of total regional electricity demand; the map describes model inputs.}
+\label{fig:loadmap}
+\end{figure}
+
+Full coverage brings public average system cost to or below the no-data-center benchmark in 23 of the 25 assessed regions (figure~\ref{fig:avgcostmap}). The largest reductions include TREW (approximately \$7.8/MWh), PJMC (\$7.5/MWh), and PJMW (\$7.4/MWh), whereas CASO remains approximately \$2.2/MWh above the benchmark and MISE approximately \$0.3/MWh above it. Regional cost accounting excludes payments for electricity imports and exports, so these differences describe the modeled allocation of regional system costs.
+
+\begin{figure}[p]
+\centering
+\includegraphics[width=\linewidth]{figures/results/regional_public_cost_change.png}
+\caption{Change in regional public average system cost under full three-pillars coverage relative to no data centers. NYCW is excluded because its data center demand is served by model slack; the map's 2027--2040 label identifies modeled period starts, whose represented years extend through 2044.}
 \label{fig:avgcostmap}
 \end{figure}
+
+Full coverage reduces annual-average public CO$_2$ emissions in 15 of the 25 assessed regions, with ten remaining above the no-data-center benchmark (figure~\ref{fig:emissionsmap}). The mapped net reduction is approximately 9.3~Mt/year, equivalent to about 167~Mt over 2027--2044; the largest reduction is in SRCA (about 7.4~Mt/year), while the largest increase is in PJMW (about 7.0~Mt/year). Residual increases range from less than 0.01~Mt/year in FRCC to about 3.5\% of baseline emissions in PJMW, showing that national mitigation does not guarantee mitigation in every region.
+
+\begin{figure}[p]
+\centering
+\includegraphics[width=\linewidth]{figures/results/regional_public_emissions_change.png}
+\caption{Annual-average public CO$_2$ emissions change under full three-pillars coverage relative to no data centers, weighted by represented period duration over 2027--2044. Checks identify regions at or below the benchmark, crosses identify increases, and hatching excludes NYCW.}
+\label{fig:emissionsmap}
+\end{figure}
+
+\subsection{Coverage needed for sustained mitigation varies by outcome}
+
+The minimum coverage that meets a regional benchmark can differ across average cost, marginal cost, and emissions (figure~\ref{fig:geofacet}). Public average system cost is mitigated at the lowest tested coverage, 10\%, in ten regions: BASN, CANO, NYUP, PJMC, PJMD, PJME, PJMW, SPPN, SRSG, and TREW. At full coverage, 23 regions meet the average-cost benchmark, 23 meet the marginal-cost benchmark, and 15 meet the emissions benchmark.
+
+These thresholds require an outcome to remain at or below the no-data-center benchmark at every higher tested coverage. Consequently, an initial improvement does not establish sustained mitigation: NYUP and PJME cross their emissions benchmarks at low coverage but exceed them again at full coverage. NYUP marginal cost excludes the 2030--2034 period because of a documented battery-cycling artifact; this reporting adjustment does not remove any effect the artifact may have had on investment decisions.
+
+\begin{figure}[p]
+\centering
+\includegraphics[width=\linewidth,height=0.77\textheight,keepaspectratio]{figures/results/regional_coverage_thresholds.png}
+\caption{Lowest tested coverage that meets each region's no-data-center benchmark at every higher tested coverage for emissions, marginal cost, and average system cost. Hatched bars show outcomes still above the benchmark at full coverage, with labels indicating the remaining percentage excess. NYUP marginal cost omits 2030--2034 and reweights the remaining periods.}
+\label{fig:geofacet}
+\end{figure}
+
+\subsection{Generation and transmission shifts accompany regional emissions increases}
+
+The regional energy balance helps explain why full coverage leaves some emissions above the no-data-center benchmark (figure~\ref{fig:energybalance}). In PJMW, annual-average public clean generation falls by approximately 70~TWh, while additional data center surplus and net imports contribute approximately 18 and 40~TWh, respectively; coal and gas generation increase by approximately 4.4 and 7.9~TWh. In MISE, lower public clean generation and net imports accompany an increase of approximately 2.3~TWh/year in gas generation, illustrating how regional adjustments can offset part of the emissions benefit from clean procurement.
+
+\begin{figure}[p]
+\centering
+\includegraphics[width=\linewidth]{figures/results/regional_energy_balance_changes.png}
+\caption{Annual-average changes in public clean generation, surplus clean electricity supplied by data centers, net transmission inflows, and fossil generation in regions with residual emissions increases under full coverage. Values compare full coverage with no data centers over 2027--2044; labels below the bars give the corresponding emissions changes.}
+\label{fig:energybalance}
+\end{figure}
+\clearpage
 
 \section{Discussion}
 Results vary by region 
 
 \section{Methods}
-Temoa is an large scale energy model. Our experiments use the CONUS 26 zone dataset published in may 2025 and available at Cite [OEO, 2026]. We represent the US as 26 zones roughly defined by NERC []. Demand is at an hourly resolution and sourced from [NREL] and projected to 2040 from [IEA AEO]. Generation, also at hourly resolution is regionally based. Each region has a collection of built and potential energy sources based on [FILL]. Transmisison between regions is lossy and based on the overall energy flow between these regions in the existing grid [CHECK]. The linear program behind temoa sees the demand for a representative 3360 hour (20 week) year and chooses which generation capacity to build, retire, and dispatch to fulfill the period in question. We model four periods: 2027-2030, 2030-2035, 2035-2040, and 2040-2045. The objective is minimal present cost. 
+Temoa is an large scale energy model. Our experiments use the CONUS 26 zone dataset published in may 2025 and available at \textit{(source needed: OEO CONUS 26-zone dataset, 2026)}. We represent the US as 26 zones roughly defined by RTO / ISO and other grid governing boundaries. Demand is at an hourly resolution and sourced from \cite{mai_electrification_2020} \textit{(source needed: Princeton REPEAT)}, these are projected to 2040 from \textit{(source needed: EIA AEO demand-growth inputs; edition unconfirmed)}. Generation, also at hourly resolution is regionally based. Each region has a collection of built and potential energy sources based on \textit{(sources needed: EIA generation inputs; PowerGenome)}. Transmisison between regions is lossy and based on the overall energy flow between these regions in the existing grid \cite{eia_preliminary_2026} \textit{(source needed: PUDL processing)}. The linear program behind temoa sees the demand for a representative 3360 hour (20 week) year and chooses which generation capacity to build, retire, and dispatch to fulfill the period in question. We model four periods: 2027-2030, 2030-2035, 2035-2040, and 2040-2045. The objective is minimal present cost. 
 
 \subsection{Three Pillars in Temoa}
 
 We build simulations including every combination of the three pillars. 
 
-We model additionality by constraining the electricity that feeds the servers to come from renewable sources built after 2027. We create a special "server electricity" that can only be made by these eligible plants. When relaxing additionality, we do not take a plant's creation year into account. 
+We model additionality by constraining the electricity that feeds the data centers to come from renewable sources built after 2027. We create a special "data center electricity" that can only be made by these eligible plants. When relaxing additionality, we do not take a plant's creation year into account. 
 
-Hourly-matching is native to temoa; this hourly-resolution energy model enforces that electric demand meets supply at each hour. When we code the server load such that it can only be met by renewables, hourly-matching is automatically enforced. When relaxing hourly-matching, we allow servers to be fed with both server-electricity and regular electricity. If not hourly-matched, we require that the total, annual generated server-electricity from eligible plants equal the total, annual demand of the servers. 
+Hourly-matching is native to temoa; this hourly-resolution energy model enforces that electric demand meets supply at each hour. When we code the data center load such that it can only be met by renewables, hourly-matching is automatically enforced. When relaxing hourly-matching, we allow data centers to be fed with both data center-electricity and regular electricity. If not hourly-matched, we require that the total, annual generated data center-electricity from eligible plants equal the total, annual demand of the data centers. 
 
-We enforce deliverability by forcing the server load to come from generators in its same NERC [CHECK] region. We do not build transmission for server-electricity. When relaxing deliverability, we build server-transmission lines in the model such that eligible server-electricity to feed data centers can move across regions. 
+We enforce deliverability by forcing the data center load to come from generators in its same NERC [CHECK] region. We do not build transmission for data center-electricity. When relaxing deliverability, we build data center-transmission lines in the model such that eligible data center-electricity to feed data centers can move across regions. 
 
-We also include a server-electricity to electricity converter. This allow leftover server-electricity to flow into the regular grid and meet the load of other sectors like transportation and industry. 
+We also include a data center-electricity to electricity converter. This allow leftover data center-electricity to flow into the regular grid and meet the load of other sectors like transportation and industry. 
 
-One noteworthy decision here is relaxing hourly matching whenever deliverability is relaxed. This is because without deliverability, energy procurement becomes an accounting exercise rather than a simulation of the grid graph's flows. Hourly matching without deliverability would thus enforce deploying server-electricity across hours with batteries and overbuilt renewables, and doing so up to thousands of miles away from where the load is. 
+One noteworthy decision here is relaxing hourly matching whenever deliverability is relaxed. This is because without deliverability, energy procurement becomes an accounting exercise rather than a simulation of the grid graph's flows. Hourly matching without deliverability would thus enforce deploying data center-electricity across hours with batteries and overbuilt renewables, and doing so up to thousands of miles away from where the load is. 
 
 \subsubsection{Partial Coverage}
-We model the complete regulation of servers under the three pillars, and we also model regulating various percetages server load at every region and hour. In some cases, it is not necessary to regulate every MWh of server load to keep average costs, marginal costs, and CO2 emissions "unimpacted" from the addition of servers.
+We model the complete regulation of data centers under the three pillars, and we also model regulating various percetages data center load at every region and hour. In some cases, it is not necessary to regulate every MWh of data center load to keep average costs, marginal costs, and CO2 emissions "unimpacted" from the addition of data centers.
 
 \subsubsection{Two-Step Solve}
-Each coverage level is solved twice (figure~\ref{fig:twostep}): step 1 removes the converter so the server and public sides each build their own optimal fleet, and step 2 fixes server-side capacity (generators and batteries) at the step-1 result, restores the converter (efficiency 0.99) and lets the public grid re-optimize its build and dispatch. All results are from step 2, where server dispatch is free and only server capacity is fixed.
+Each coverage level is solved twice (figure~\ref{fig:twostep}): step 1 removes the converter so the data center and public sides each build their own optimal fleet, and step 2 fixes data center-side capacity (generators and batteries) at the step-1 result, restores the converter (efficiency 0.99) and lets the public grid re-optimize its build and dispatch. All results are from step 2, where data center dispatch is free and only data center capacity is fixed.
 
 \begin{figure}[htbp]
 \centering
 \includegraphics[width=0.8\linewidth]{server_two_step_wiring_diagram.png}
-\caption{Two-step solve. Step 1: the server and public paths are disconnected, giving separate, individually optimal buildouts. Step 2: the \texttt{server\_to\_elec} converter is added and the server-side build is fixed at the step-1 result (*); the public grid re-optimizes around it.}
+\caption{Two-step solve. Step 1: the data center and public paths are disconnected, giving separate, individually optimal buildouts. Step 2: the \texttt{data center\_to\_elec} converter is added and the data center-side build is fixed at the step-1 result (*); the public grid re-optimizes around it.}
 \label{fig:twostep}
 \end{figure}
 
@@ -156,9 +196,81 @@ The code underlying our implementation of three-pillars and its analysis is avai
 \suppdata{Sample text inserted for demonstration.}
 
 
-\section*{References}
+% Numeric references in citation order, generated from the supplied BibTeX database.
+\bibliographystyle{iopart-num}
+\bibliography{temoaDataCenterThreePillars}
 
 
+
+\clearpage
+\appendix
+\section{Supplementary figures and supporting context}
+
+The presentation includes additional dispatch examples, resource information, and earlier model results. The hourly dispatch and resource-capacity figures support the national and regional analysis; the generation-mix and Texas network figures use earlier model configurations and are retained as separate supporting evidence. Technology screening costs describe model inputs rather than solved electricity-system outcomes.
+
+\subsection{Hourly dispatch and renewable resources}
+
+The representative-week comparisons show contrasting renewable profiles in TREW and FRCC, together with changes in electricity supplied to the public grid (figures~\ref{fig:texashourly} and~\ref{fig:floridahourly}). These examples describe week 14 of the 2030 modeled period and do not establish annual or national reliability outcomes. Figure~\ref{fig:resourcecaps} provides regional context for wind and solar resource availability and the investment costs of selected resource bins.
+
+\begin{figure}[p]
+\centering
+\includegraphics[width=\linewidth]{figures/results/texas_hourly_dispatch.png}
+\caption{Hourly dispatch in TREW for representative week 14 of 2030, comparing unregulated data centers with full three-pillars coverage. Stacked areas show solar and wind generation, with lines for total load, public-grid generation excluding storage, imports, and surplus data center electricity supplied to the grid.}
+\label{fig:texashourly}
+\end{figure}
+
+\begin{figure}[p]
+\centering
+\includegraphics[width=\linewidth]{figures/results/florida_hourly_dispatch.png}
+\caption{Hourly dispatch in FRCC for representative week 14 of 2030 under unregulated demand and full three-pillars coverage. The comparison illustrates regional differences in renewable output and public-grid supply over the same representative week.}
+\label{fig:floridahourly}
+\end{figure}
+
+\begin{figure}[p]
+\centering
+\includegraphics[width=\linewidth,height=0.80\textheight,keepaspectratio]{figures/results/renewable_resource_caps.png}
+\caption{Regional shares of wind and solar resource capacity used in 2040 under unregulated data center demand and full three-pillars coverage. Markers identify selected investment-cost bins and their cumulative resource capacity; resource availability is an input to the capacity-expansion model.}
+\label{fig:resourcecaps}
+\end{figure}
+
+\subsection{Earlier generation-mix comparison}
+
+Figure~\ref{fig:earliergeneration} retains the presentation's generation comparison from an earlier model configuration. It shows renewable generation increasing and natural-gas generation decreasing under full coverage, with battery discharge reported separately from primary generation. Its numerical totals are not combined with the main Results.
+
+\begin{figure}[p]
+\centering
+\includegraphics[width=\linewidth]{figures/results/earlier_model_generation_mix.png}
+\caption{Generation mix in the presentation's earlier model comparison, with unregulated data centers and full three-pillars coverage at each modeled period start. Hatched bars denote full coverage, squares show battery discharge separately, and diamonds indicate data center demand.}
+\label{fig:earliergeneration}
+\end{figure}
+
+\subsection{Technology-cost context}
+
+\begin{figure}[p]
+\centering
+\includegraphics[width=\linewidth]{figures/results/technology_screening_lcoe.png}
+\caption{First-year technology screening costs for 2035 in the model's input assumptions. The ranges reflect the chart's resource and operating assumptions and are not levelized costs calculated from optimized model dispatch.}
+\label{fig:screeninglcoe}
+\end{figure}
+
+\subsection{Exploratory Texas network analysis}
+
+A separate Texas study maps earlier capacity-expansion scenarios to the synthetic ACTIVSg2000 transmission network (figures~\ref{fig:texasnetwork} and~\ref{fig:texasadditions}). These results illustrate network-constrained dispatch and candidate transmission additions; they do not validate the transmission representation of the national analysis. The recorded calibration and expansion runs include iteration-limit terminations, so the additions should be treated as exploratory solutions rather than demonstrated minimum requirements.
+
+\begin{figure}[p]
+\centering
+\includegraphics[width=\linewidth]{figures/results/texas_network_dispatch.png}
+\caption{Exploratory Texas dispatch outcomes on a synthetic network calibrated to 2025, comparing earlier baseline and three-pillars scenarios for 2027--2040. Panels report renewable curtailment, gas generation, operating cost relative to unconstrained transmission, and congested lines.}
+\label{fig:texasnetwork}
+\end{figure}
+
+\begin{figure}[p]
+\centering
+\includegraphics[width=\linewidth]{figures/results/texas_network_additions.png}
+\caption{Exploratory line and transformer additions and resulting dispatch outcomes for the earlier Texas network scenarios. Additions are relative to the synthetic network's 2025 calibration, and iteration-limit terminations prevent interpreting the plotted solutions as proven minimum investments.}
+\label{fig:texasadditions}
+\end{figure}
+\clearpage
 
 \end{document}
 

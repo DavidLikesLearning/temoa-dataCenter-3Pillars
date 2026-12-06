@@ -1,0 +1,162 @@
+PAPER REVIEW AFTER DRAFTING THE RESULTS — 2026-12-02
+
+Scope: Read the entire revised draft, including abstract, introduction, Results,
+Discussion, Methods, Conclusions, back matter, and supporting figures. Checked
+Results against the presentation's exact embedded images, registered scripts,
+and the small extracted data tables copied into results_sources/. This review
+identifies missing work; external literature claims have not been fact-checked.
+MIGRATION STATUS — 2026-12-02
+The prepared Results and supplementary figures are now integrated into this
+repository's main.tex, at the author's request to continue the migration.
+The original draft is preserved in results_sources/main_before_results_migration.tex.
+The 15 figures in figures/results/ match the staged presentation images exactly;
+results_sources/ contains the source guide, figure hashes, and checking tables.
+All text outside Results and the added supplementary appendix is unchanged.
+The migrated narrative follows the registered tables and embedded figures where
+slide prose disagrees; the discrepancies below remain visible for author review.
+The draft still needs the substantive work listed below before publication.
+
+PRIORITY 1 — ALIGN THE PAPER'S ARGUMENT WITH THE AVAILABLE RESULTS
+
+1. Discussion is still only "Results vary by region". Develop the distinction
+   between total system cost and public cost allocation, national and regional
+   mitigation, renewable procurement and displaced public generation, and the
+   limits of regional transmission accounting. Explain the policy implications
+   of the CASO and MISE cost exceptions and the regional emissions exceptions.
+
+2. Conclusions currently rank hourly matching, deliverability, and additionality.
+   The migrated main Results test joint three-pillars coverage, not isolated
+   pillar relaxations. Add the actual pillar-combination results and their
+   provenance, or rewrite the conclusions around the coverage analysis. The
+   "few hundred [CHECK] GWh" supporting claim needs a calculation and source.
+
+3. Abstract promises uncertainty analyses of demand, electricity prices, and grid
+   development and claims added resiliency. Those analyses and reliability
+   metrics are absent. Supply the analyses or narrow these claims. The existence
+   of an old sensitivity image in the folder does not establish a documented
+   sensitivity study for the current Results.
+
+4. Methods says all results use the two-step solve; the supporting generation
+   mix and Texas network figures use earlier model configurations. Clarify the
+   scope of that statement if those figures are retained. The Texas figures
+   need their own methods and limitations before becoming substantive evidence.
+
+PRIORITY 2 — COMPLETE DEFINITIONS AND METHODS
+
+5. Define public and data center costs mathematically, including who pays for
+   procurement, treatment of uncovered demand and surplus electricity, and the
+   difference between data center average cost and incremental system-cost
+   recovery charges. State that regional cost calculations do not settle
+   electricity imports/exports and discuss implications for regional comparisons.
+
+6. Reconcile period-start shorthand 2027/2030/2035/2040 with represented calendar
+   years 2027-2044. The original cost figures say "to 2040" or "2027-2040" while
+   the inventory clarifies that period weights cover 3/5/5/5 years. Document the
+   actual cost horizon and discounting equation and align all labels before
+   publication. Annual-average emissions and the 2040 snapshot give different
+   conclusions; retain that distinction.
+
+7. Explain and source representative-week selection, annual weighting, demand
+   profiles and projections, regional boundaries, renewable availability,
+   eligible technologies, resource limits, retirements, storage duration and
+   efficiency, transmission capacities/losses, and load-shedding penalties.
+   The slide's technology-cost table belongs in Methods/SI with sources; it has
+   blank operating-cost cells and should not be treated as a completed table.
+
+8. Define additionality's commissioning cutoff precisely (after 2027 versus
+   in/after the first model year), hourly accounting, deliverability boundaries,
+   and how surplus electricity is treated. Explain why any pillar-relaxation
+   scenarios couple relaxed deliverability and hourly matching if retained.
+
+9. Document the myopic solve, solver status/tolerances, both optimization steps,
+   and the capital-cost truncation correction. The old Results referred to an
+   SI correction but there is no supplied SI explanation. Keep implementation
+   details in Methods/SI rather than Results captions.
+
+10. Explain exclusions and numerical artifacts: NYCW's data center demand is
+    served by slack; its exclusion differs across some national and regional
+    measures. NYUP marginal cost omits 2030-2034 and reweights 3:5:5; omitting
+    an affected reporting period does not correct potentially distorted builds.
+    Provide an investment/dispatch sensitivity before strong NYUP conclusions.
+
+11. Define sustained mitigation: a benchmark must be met at all higher tested
+    coverages. The completed grid is 10,20,30,40,60,80,90,100%, not every decile;
+    50% and 70% are missing. Do not interpolate exact policy thresholds. Add a
+    region-acronym table and map/data dictionary.
+
+PRIORITY 3 — ADD VALIDATION, SENSITIVITIES, AND REPRODUCIBILITY
+
+12. A current-model national generation figure is still needed if generation
+    totals are central. The slide's generation-mix chart is an earlier run and
+    must not be used to validate the main model's generation totals.
+
+13. Add sensitivities to data center growth and siting, gas and technology costs,
+    clean resource availability, transmission constraints, chronology, and the
+    treatment of surplus electricity. Validate the capacity expansion baseline
+    against appropriate observed or published benchmarks.
+
+14. Texas network analysis is exploratory and uses a synthetic network, not the
+    real ERCOT topology. Document calibration, siting, representative-hour
+    selection, constraint treatment, iteration limits, and acceptance tests.
+    The inventory reports seven of eight expansion stages reached iteration
+    limits, and calibration missed its curtailment tolerance; do not claim
+    demonstrated minimum additions or use this as national grid validation.
+
+15. Archive versioned inputs, solved outputs, scripts, environment/solver versions,
+    and provenance for every published figure. The source guide records an older
+    embedded version of the national average-cost figure and an unresolved
+    historical LCOE plotting revision. Copied images and summary tables are a
+    useful audit trail but not a self-contained model reproducibility package.
+    Remove the trailing period inside the GitHub URL in the current Data section.
+
+PRIORITY 4 — FINISH REFERENCES, PRESENTATION, AND SUBMISSION MATERIAL
+
+16. Replace all literal "Cite [...]" placeholders with real LaTeX citations, link
+    the supplied bibliography, and populate References. Verify the time-sensitive
+    policy, demand, investment, auction, and project-blockage claims against
+    primary sources. Check that energy and electricity denominators are not
+    conflated. The novelty claim needs a literature basis.
+
+17. Resolve [FILL], [CHECK], NERC [], NREL, AEO, and other input-source placeholders.
+    Correct spelling and grammar throughout the older sections (e.g., contiguous
+    US, Canada, transmission, percentages, and agency names).
+
+18. Complete corresponding-author identity/email, affiliations, keywords,
+    acknowledgments, funding, author contributions, data availability, and
+    supplementary-data statements. Remove template sample text and resolve
+    journal/template metadata with the intended submission format.
+
+19. Exact slide images have been preserved. Dense regional figures and some
+    network chart annotations need larger type or split panels at final journal
+    size; recover vector originals where available. Any label revision must
+    preserve values and provenance. Decorative photographs and the logo are
+    archived but are not analytical Results figures.
+
+CONTRADICTIONS IDENTIFIED FOR AUTHOR DECISION
+
+- Slide emissions prose: -41.1 Mt/year and -740 Mt cumulative versus the embedded
+  map's approximately -9.3 Mt/year and -167 Mt cumulative.
+- Slide claim: 22 of 25 regions reduce emissions versus 15 in the registered data.
+  Existing paper: 17 emissions / 22 marginal-cost regions versus 15 / 23 in the
+  revised threshold table (the marginal-cost count uses the NYUP adjustment).
+- Slide regional prose uses national costs $37.1 -> $38.4/MWh, whereas the
+  national average-cost table reports $37.823 -> $42.126/MWh without regulation.
+- At 60% coverage public average cost is $38.072/MWh, slightly above the $37.823
+  benchmark; 80% is the first tested level below it. "About 60%" is approximate.
+- Full coverage is below the national annual-average emissions benchmark but
+  remains approximately +20.8 Mt/year above it in the 2040 snapshot.
+- Claims of renewable additions and reduced gas need a stated comparison:
+  versus unregulated demand, full coverage adds about 135 GW solar and 104 GW
+  batteries but reduces wind by about 19 GW and gas by about 11 GW. Standing
+  generation-plus-storage capacity increases by about 212 GW.
+- All remaining regional emissions gaps are not under 3%: PJMW is about 3.48%
+  and NYUP about 3.39%. Earlier regional mechanism claims such as RMRG's 8 TWh
+  of displaced wind and CASO's 30 TWh of lost imports are not carried forward
+  without a matching model version and time scope.
+
+DRAFT VALIDATION
+
+The proposed paper compiles successfully with latexmk/pdflatex. Figure paths
+resolve and cross-references are populated. All 15 analytical slide images are
+copied exactly; every added caption contains at most three sentences. The older
+non-Results text remains unchanged, so the missing items above still apply.

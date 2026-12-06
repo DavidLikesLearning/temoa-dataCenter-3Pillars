@@ -1,0 +1,81 @@
+scenario,period,category,value_twh
+"Data centers, no requirements",2027,Nuclear,854.600000
+"Data centers, no requirements",2027,Coal,1020.100000
+"Data centers, no requirements",2027,Hydro (conventional),248.400000
+"Data centers, no requirements",2027,Natural gas,1258.200000
+"Data centers, no requirements",2027,Distributed generation,93.800000
+"Data centers, no requirements",2027,Geothermal,29.000000
+"Data centers, no requirements",2027,Solar,363.700000
+"Data centers, no requirements",2027,Wind,576.500000
+"Data centers, no requirements",2027,Battery discharge,32.400000
+"Data centers, no requirements",2027,Data center load,186.000000
+"Data centers, no requirements",2030,Nuclear,847.100000
+"Data centers, no requirements",2030,Coal,1206.300000
+"Data centers, no requirements",2030,Hydro (conventional),247.600000
+"Data centers, no requirements",2030,Natural gas,1319.300000
+"Data centers, no requirements",2030,Distributed generation,140.500000
+"Data centers, no requirements",2030,Geothermal,32.300000
+"Data centers, no requirements",2030,Solar,399.300000
+"Data centers, no requirements",2030,Wind,777.300000
+"Data centers, no requirements",2030,Battery discharge,83.200000
+"Data centers, no requirements",2030,Data center load,412.000000
+"Data centers, no requirements",2035,Nuclear,865.400000
+"Data centers, no requirements",2035,Coal,1170.900000
+"Data centers, no requirements",2035,Hydro (conventional),251.200000
+"Data centers, no requirements",2035,Natural gas,1500.900000
+"Data centers, no requirements",2035,Distributed generation,185.900000
+"Data centers, no requirements",2035,Geothermal,35.600000
+"Data centers, no requirements",2035,Solar,689.800000
+"Data centers, no requirements",2035,Wind,1375.900000
+"Data centers, no requirements",2035,Battery discharge,150.200000
+"Data centers, no requirements",2035,Data center load,616.000000
+"Data centers, no requirements",2040,Nuclear,865.300000
+"Data centers, no requirements",2040,Coal,1153.900000
+"Data centers, no requirements",2040,Hydro (conventional),249.700000
+"Data centers, no requirements",2040,Natural gas,1345.900000
+"Data centers, no requirements",2040,Distributed generation,197.400000
+"Data centers, no requirements",2040,Geothermal,48.700000
+"Data centers, no requirements",2040,Solar,1145.500000
+"Data centers, no requirements",2040,Wind,1696.700000
+"Data centers, no requirements",2040,Battery discharge,227.400000
+"Data centers, no requirements",2040,Data center load,686.000000
+100% 3P,2027,Nuclear,854.542806
+100% 3P,2027,Coal,952.823717
+100% 3P,2027,Hydro (conventional),248.394756
+100% 3P,2027,Natural gas,1089.988795
+100% 3P,2027,Distributed generation,93.661993
+100% 3P,2027,Geothermal,45.661038
+100% 3P,2027,Solar,508.419949
+100% 3P,2027,Wind,663.235247
+100% 3P,2027,Battery discharge,88.923037
+100% 3P,2027,Data center load,186.000000
+100% 3P,2030,Nuclear,845.972637
+100% 3P,2030,Coal,1151.120945
+100% 3P,2030,Hydro (conventional),245.854598
+100% 3P,2030,Natural gas,871.365318
+100% 3P,2030,Distributed generation,140.358097
+100% 3P,2030,Geothermal,61.516132
+100% 3P,2030,Solar,721.788926
+100% 3P,2030,Wind,956.588689
+100% 3P,2030,Battery discharge,202.036882
+100% 3P,2030,Data center load,412.000000
+100% 3P,2035,Nuclear,859.940552
+100% 3P,2035,Coal,1179.064043
+100% 3P,2035,Hydro (conventional),251.173511
+100% 3P,2035,Natural gas,1092.274602
+100% 3P,2035,Distributed generation,185.755783
+100% 3P,2035,Geothermal,64.708746
+100% 3P,2035,Solar,1105.725926
+100% 3P,2035,Wind,1368.617526
+100% 3P,2035,Battery discharge,319.391178
+100% 3P,2035,Data center load,616.000000
+100% 3P,2040,Nuclear,861.112820
+100% 3P,2040,Coal,1165.862109
+100% 3P,2040,Hydro (conventional),249.878772
+100% 3P,2040,Natural gas,1070.395557
+100% 3P,2040,Distributed generation,197.505936
+100% 3P,2040,Geothermal,65.087984
+100% 3P,2040,Solar,1476.257875
+100% 3P,2040,Wind,1646.476395
+100% 3P,2040,Battery discharge,405.548562
+100% 3P,2040,Data center load,686.000000

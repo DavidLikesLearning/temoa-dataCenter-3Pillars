@@ -1,0 +1,51 @@
+This is BibTeX, Version 0.99d (TeX Live 2025)
+Capacity: max_strings=200000, hash_size=200000, hash_prime=170003
+The top-level auxiliary file: main.aux
+The style file: iopart-num.bst
+Database file #1: temoaDataCenterThreePillars.bib
+Reallocated wiz_functions (elt_size=4) to 6000 items from 3000.
+Warning--empty year in baker_ai-driven_nodate
+Warning--empty journal in baker_ai-driven_nodate
+Warning--empty journal in zeyen_temporal_2024
+You've used 26 entries,
+            3033 wiz_defined-function locations,
+            761 strings with 11838 characters,
+and the built_in function-call counts, 25411 in all, are:
+= -- 3013
+> -- 420
+< -- 1
++ -- 171
+- -- 142
+* -- 1822
+:= -- 2560
+add.period$ -- 0
+call.type$ -- 26
+change.case$ -- 22
+chr.to.int$ -- 0
+cite$ -- 29
+duplicate$ -- 2310
+empty$ -- 2422
+format.name$ -- 139
+if$ -- 5960
+int.to.chr$ -- 0
+int.to.str$ -- 26
+missing$ -- 262
+newline$ -- 88
+num.names$ -- 23
+pop$ -- 544
+preamble$ -- 1
+purify$ -- 0
+quote$ -- 0
+skip$ -- 210
+stack$ -- 0
+substring$ -- 4184
+swap$ -- 546
+text.length$ -- 1
+text.prefix$ -- 0
+top$ -- 0
+type$ -- 0
+warning$ -- 3
+while$ -- 237
+width$ -- 28
+write$ -- 221
+(There were 3 warnings)

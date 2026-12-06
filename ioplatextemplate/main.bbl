@@ -1,0 +1,147 @@
+\providecommand{\newblock}{}
+\begin{thebibliography}{10}
+\expandafter\ifx\csname url\endcsname\relax
+  \def\url#1{{\tt #1}}\fi
+\expandafter\ifx\csname urlprefix\endcsname\relax\def\urlprefix{URL }\fi
+\providecommand{\eprint}[2][]{\url{#2}}
+% Bibliography created with iopart-num v2.1
+% /biblio/bibtex/contrib/iopart-num
+
+\bibitem{masanet_recalibrating_2020}
+Masanet E, Shehabi A, Lei N, Smith S and Koomey J 2020 {\em Science\/} {\bf
+  367} 984--986
+  \urlprefix\url{https://www.science.org/doi/10.1126/science.aba3758}
+
+\bibitem{shehabi_2024_2024}
+Shehabi A, Newkirk A, Smith S~J, Hubbard A, Lei N, Siddik M~A~B, Holecek B,
+  Koomey J, Masanet E and Sartor D 2024 {\em Energy Analysis \& Environmental
+  Impacts Division\/} \urlprefix\url{https://escholarship.org/uc/item/32d6m0d1}
+
+\bibitem{us_eia_annual_2026}
+{US EIA} 2026 Annual {Energy} {Outlook} 2026
+  \urlprefix\url{https://www.eia.gov/outlooks/aeo/}
+
+\bibitem{edison_electric_institute_strengthening_2025}
+{Edison Electric Institute} 2025 Strengthening {America}'s {Energy}
+  {Infrastructure} to {Increase} {Reliability} and {Lower} {Costs}
+
+\bibitem{ethan_howland_data_2026}
+{Ethan Howland} 2026 Data centers were 40\% of {PJM} capacity costs in last
+  auction
+  \urlprefix\url{https://www.utilitydive.com/news/data-centers-pjm-capacity-auction/808951/}
+
+\bibitem{noauthor_data_nodate}
+Data {Center} {Watch} {Report} {Q2} 2025 {UPDATE}
+  \urlprefix\url{https://www.datacenterwatch.org/q1-2026}
+
+\bibitem{teale_many_2026}
+Teale C 2026 Many localities have tried data center moratoriums, tracker finds
+  \urlprefix\url{https://www.route-fifty.com/artificial-intelligence/2026/08/many-localities-have-tried-data-center-moratoriums-tracker-finds/415696/}
+
+\bibitem{abramson_accurate_2024}
+Abramson J, Adler J, Dunger J, Evans R, Green T, Pritzel A, Ronneberger O,
+  Willmore L, Ballard A~J, Bambrick J, Bodenstein S~W, Evans D~A, Hung C~C,
+  O’Neill M, Reiman D, Tunyasuvunakool K, Wu Z, Žemgulytė A, Arvaniti E,
+  Beattie C, Bertolli O, Bridgland A, Cherepanov A, Congreve M, Cowen-Rivers
+  A~I, Cowie A, Figurnov M, Fuchs F~B, Gladman H, Jain R, Khan Y~A, Low C~M~R,
+  Perlin K, Potapenko A, Savy P, Singh S, Stecula A, Thillaisundaram A, Tong C,
+  Yakneen S, Zhong E~D, Zielinski M, Žídek A, Bapst V, Kohli P, Jaderberg M,
+  Hassabis D and Jumper J~M 2024 {\em Nature\/} {\bf 630} 493--500 ISSN
+  1476-4687 \urlprefix\url{https://www.nature.com/articles/s41586-024-07487-w}
+
+\bibitem{noauthor_nobel_nodate}
+Nobel {Prize} in {Chemistry} 2024
+  \urlprefix\url{https://www.nobelprize.org/prizes/chemistry/2024/press-release/}
+
+\bibitem{baker_ai-driven_nodate}
+Baker K, Kay J, Zgubicˇ M, Toni L, Bohez S, Perim E, Deisenroth M~P, Liguori
+  S, Madjiheurem S, Witherspoon S, Elster S, Levin K and Piloto L
+
+\bibitem{owerko_optimal_2020}
+Owerko D, Gama F and Ribeiro A 2020 Optimal {Power} {Flow} {Using} {Graph}
+  {Neural} {Networks} {\em {ICASSP} 2020 - 2020 {IEEE} {International}
+  {Conference} on {Acoustics}, {Speech} and {Signal} {Processing} ({ICASSP})\/}
+  pp 5930--5934 ISSN 2379-190X iSSN: 2379-190X
+  \urlprefix\url{https://ieeexplore.ieee.org/document/9053140}
+
+\bibitem{us_department_of_the_treasury_internal_revenue_service_credit_2025}
+{US Department of the Treasury Internal Revenue Service} 2025 Credit for
+  {Production} of {Clean} {Hydrogen} and {Energy} {Credit}
+  \urlprefix\url{https://www.federalregister.gov/documents/2025/01/10/2024-31513/credit-for-production-of-clean-hydrogen-and-energy-credit}
+
+\bibitem{european_union_commission_2024}
+{European Union} 2024 Commission {Delegated} {Regulation} ({EU}) 2023/1184 of
+  10 {February} 2023 supplementing {Directive} ({EU}) 2018/2001 of the
+  {European} {Parliament} and of the {Council} by establishing a {Union}
+  methodology setting out detailed rules for the production of renewable fuels
+  of non-biological origin legislative Body: OP\_DATPRO
+  \urlprefix\url{http://data.europa.eu/eli/reg_del/2023/1184/2024-06-10}
+
+\bibitem{sam_bartlett_three_2024}
+{Sam Bartlett} and {Joe Williams} 2024 The “three pillars” are gaining
+  momentum in the green hydrogen industry
+  \urlprefix\url{https://gh2.org/sites/default/files/2024-01/GH2%20briefing%20three%20pillars%20CAN-EU-US.pdf}
+
+\bibitem{ricks_minimizing_2023}
+Ricks W, Xu Q and Jenkins J~D 2023 {\em Environmental Research Letters\/} {\bf
+  18} 014025 ISSN 1748-9326
+  \urlprefix\url{https://doi.org/10.1088/1748-9326/acacb5}
+
+\bibitem{zeyen_temporal_2024}
+Zeyen E, Riepin I and Brown T 2024
+  \urlprefix\url{https://depositonce.tu-berlin.de/handle/11303/22486}
+
+\bibitem{vabson_optimal_2026}
+Vabson M, Zater M~E, Sajadi A, Baker K and Hodge B~M 2026 Optimal
+  {County}-{Level} {Siting} of {Data} {Centers} in the {United} {States}
+  arXiv:2601.16315 [eess.SY] \urlprefix\url{http://arxiv.org/abs/2601.16315}
+
+\bibitem{park_when_2026}
+Park C and Jin G 2026 When {Should} {Green} {Data} {Centres} {Receive}
+  {Preferential} {Grid} {Access}? {Renewable} {Procurement} {Claims}, {Utility}
+  {Regulation} and {Grid}-{Positive} {Evidence}
+  \urlprefix\url{https://papers.ssrn.com/abstract=7119970}
+
+\bibitem{senga_flexible_2026}
+Senga J~R~L, Wang S and Knittel C~R 2026 {\em iScience\/} {\bf 29} 116497 ISSN
+  2589-0042
+  \urlprefix\url{https://www.sciencedirect.com/science/article/pii/S2589004226018729}
+
+\bibitem{johnson_power_2026}
+Johnson J~X, Wade C, Blackhurst M, DeCarolis J~F, de~Queiroz A~R, Posen I~D and
+  Jaramillo P 2026 {\em Environmental Research Letters\/} {\bf 21} 114007 ISSN
+  1748-9326 \urlprefix\url{https://doi.org/10.1088/1748-9326/ae6c3d}
+
+\bibitem{muller_measuring_2026}
+Muller N~Z 2026 Measuring the {Impact} of {Data} {Centers} in the {United}
+  {States} {Economy}: {Monetary} {Damage} from {Air} {Pollution} and
+  {Greenhouse} {Gas} {Emissions}
+  \urlprefix\url{https://www.nber.org/papers/w35100}
+
+\bibitem{linus_beer_understanding_2026}
+{Linus Beer} 2026 Understanding the {Drivers} of {Rising} {Electricity} {Rates}
+  and the {Role} of {Data} {Centers}
+
+\bibitem{noauthor_house_nodate}
+House passes ratepayer protection bill to limit data center cost shifts
+  {\textbar} {Utility} {Dive}
+  \urlprefix\url{https://www.utilitydive.com/news/house-passes-ratepayer-protection-bill-data-centers/830658/}
+
+\bibitem{viswanath_state_2026}
+Viswanath T 2026 The state of large load rate design: {Insights} from the
+  {DELTa} database
+  \urlprefix\url{https://www.cobank.com/knowledge-exchange/the-state-of-large-load-rate-design-insights-from-the-delta-database}
+
+\bibitem{mai_electrification_2020}
+Mai T, Jadun P, Logan J, McMillan C, Muratori M, Steinberg D, Vimmerstedt L,
+  Jones R, Haley B, Nelson B, Murphy C and Sun Y 2020 Electrification {Futures}
+  {Study} {Load} {Profiles} published: NREL, National Renewable Energy
+  Laboratory, https://data.nlr.gov/submissions/126
+  \urlprefix\url{https://data.nlr.gov/submissions/126}
+
+\bibitem{eia_preliminary_2026}
+{EIA} 2026 Preliminary {Monthly} {Electric} {Generator} {Inventory} (based on
+  {Form} {EIA}-{860M} as a supplement to {Form} {EIA}-860)
+  \urlprefix\url{https://www.eia.gov/electricity/data/eia860m/}
+
+\end{thebibliography}
