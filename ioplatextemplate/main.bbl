@@ -38,6 +38,10 @@ Data {Center} {Watch} {Report} {Q2} 2025 {UPDATE}
 Teale C 2026 Many localities have tried data center moratoriums, tracker finds
   \urlprefix\url{https://www.route-fifty.com/artificial-intelligence/2026/08/many-localities-have-tried-data-center-moratoriums-tracker-finds/415696/}
 
+\bibitem{noauthor_nobel_nodate}
+Nobel {Prize} in {Chemistry} 2024
+  \urlprefix\url{https://www.nobelprize.org/prizes/chemistry/2024/press-release/}
+
 \bibitem{abramson_accurate_2024}
 Abramson J, Adler J, Dunger J, Evans R, Green T, Pritzel A, Ronneberger O,
   Willmore L, Ballard A~J, Bambrick J, Bodenstein S~W, Evans D~A, Hung C~C,
@@ -49,13 +53,32 @@ Abramson J, Adler J, Dunger J, Evans R, Green T, Pritzel A, Ronneberger O,
   Hassabis D and Jumper J~M 2024 {\em Nature\/} {\bf 630} 493--500 ISSN
   1476-4687 \urlprefix\url{https://www.nature.com/articles/s41586-024-07487-w}
 
-\bibitem{noauthor_nobel_nodate}
-Nobel {Prize} in {Chemistry} 2024
-  \urlprefix\url{https://www.nobelprize.org/prizes/chemistry/2024/press-release/}
+\bibitem{hernstrom_screening_2025}
+Hernström V, Josefsson V, Sartor H, Schmidt D, Larsson A~M, Hofvind S,
+  Andersson I, Rosso A, Hagberg O and Lång K 2025 {\em The Lancet Digital
+  Health\/} {\bf 7} 175--183 ISSN 2589-7500
+  \urlprefix\url{http://lup.lub.lu.se/record/b86e819c-27f5-4865-a125-5d6fa8214156}
 
-\bibitem{baker_ai-driven_nodate}
+\bibitem{nearing_global_2024}
+Nearing G, Cohen D, Dube V, Gauch M, Gilon O, Harrigan S, Hassidim A, Klotz D,
+  Kratzert F, Metzger A, Nevo S, Pappenberger F, Prudhomme C, Shalev G, Shenzis
+  S, Tekalign T~Y, Weitzner D and Matias Y 2024 {\em Nature\/} {\bf 627}
+  559--563 ISSN 0028-0836
+  \urlprefix\url{https://pmc.ncbi.nlm.nih.gov/articles/PMC10954541/}
+
+\bibitem{banks_alpoge-claude_2026}
+Banks W~D 2026 The {Alpöge}-{Claude} proof of the {Riemann} hypothesis
+  arXiv:2612.09198 [math.NT] \urlprefix\url{http://arxiv.org/abs/2612.09198}
+
+\bibitem{kwon_machine_2026}
+Kwon T and Subramanyam A 2026 Machine {Learning}-{Enabled} {Large}-{Scale}
+  {Capacity} {Expansion} {Planning} under {Uncertainty} arXiv:2603.13508
+  [math.OC] \urlprefix\url{http://arxiv.org/abs/2603.13508}
+
+\bibitem{baker_ai-driven_2025}
 Baker K, Kay J, Zgubicˇ M, Toni L, Bohez S, Perim E, Deisenroth M~P, Liguori
-  S, Madjiheurem S, Witherspoon S, Elster S, Levin K and Piloto L
+  S, Madjiheurem S, Witherspoon S, Elster S, Levin K and Piloto L 2025 {\em
+  Tackling Climate Change with Machine Learning workshop\/}
 
 \bibitem{owerko_optimal_2020}
 Owerko D, Gama F and Ribeiro A 2020 Optimal {Power} {Flow} {Using} {Graph}
@@ -88,7 +111,7 @@ Ricks W, Xu Q and Jenkins J~D 2023 {\em Environmental Research Letters\/} {\bf
   \urlprefix\url{https://doi.org/10.1088/1748-9326/acacb5}
 
 \bibitem{zeyen_temporal_2024}
-Zeyen E, Riepin I and Brown T 2024
+Zeyen E, Riepin I and Brown T 2024 {\em Environmental Research Letters\/}
   \urlprefix\url{https://depositonce.tu-berlin.de/handle/11303/22486}
 
 \bibitem{vabson_optimal_2026}
@@ -132,6 +155,48 @@ Viswanath T 2026 The state of large load rate design: {Insights} from the
   {DELTa} database
   \urlprefix\url{https://www.cobank.com/knowledge-exchange/the-state-of-large-load-rate-design-insights-from-the-delta-database}
 
+\bibitem{us_eia_assumptions_2026}
+{US EIA} 2026 Assumptions to the {Annual} {Energy} {Outlook} 2026:
+  {Electricity} {Market} {Module} Tech. rep. U.S. Energy Information
+  Administration
+  \urlprefix\url{https://www.eia.gov/outlooks/aeo/assumptions/pdf/EMM_Assumptions.pdf}
+
+\bibitem{macknick_water_2012}
+Macknick J, Sattler S, Averyt K, Clemmer S and Rogers J 2012 {\em Environmental
+  Research Letters\/} {\bf 7} 045803
+  \urlprefix\url{https://doi.org/10.1088/1748-9326/7/4/045803}
+
+\bibitem{us_eia_form_2026}
+{US EIA} 2026 Form {EIA}-923 detailed data with previous form data
+  ({EIA}-906/920), 2025 final data released 14 September 2026
+  \urlprefix\url{https://www.eia.gov/electricity/data/eia923/}
+
+\bibitem{xing_analysis_2025}
+Xing P, England K, Moore J and McLennan J 2025 Analysis of the 2024
+  {Circulation} {Tests} at {Utah} {FORGE} and the {Response} of {Fiber} {Optic}
+  {Sensing} {Data} {\em Proceedings, 50th {Workshop} on {Geothermal}
+  {Reservoir} {Engineering}\/} (Stanford, CA: Stanford University) report
+  SGP-TR-229
+  \urlprefix\url{https://pangea.stanford.edu/ERE/db/GeoConf/papers/SGW/2025/Xing2.pdf}
+
+\bibitem{fervo_energy_enhanced_2026}
+{Fervo Energy} 2026 Enhanced {Geothermal} {Has} {Been} {Proven} at {Scale}.
+  {Here}'s {What} {Two} {Years} of {Production} {Data} {Show}
+  \urlprefix\url{https://fervoenergy.com/enhanced-geothermal-has-been-proven-at-scale-heres-what-two-years-of-production-data-show/}
+
+\bibitem{pennsylvania_general_assembly_fiscal_2025}
+{Pennsylvania General Assembly} 2025 Fiscal {Code} - {Omnibus} {Amendments},
+  {Act} of {Nov}. 12, 2025, {P}.{L}. 156, {No}. 45 section 47(2) of House Bill
+  416
+  \urlprefix\url{https://www.palegis.us/statutes/unconsolidated/law-information?sessYr=2025&sessInd=0&actNum=45}
+
+\bibitem{decarolis_open_2026}
+DeCarolis J, Jaramillo P, Johnson J, Wade C, de~Queiroz A~R, Posen D and Nicoli
+  M 2026 Open {Energy} {Outlook} 26-zone {United} {States} power sector
+  databases for {Temoa}, version 1 (usp\_26z\_base and usp\_26z\_serverdemand)
+  published by Open Energy Outlook
+  \urlprefix\url{https://datadocs.openenergyoutlook.org/en/latest/datasets.html}
+
 \bibitem{mai_electrification_2020}
 Mai T, Jadun P, Logan J, McMillan C, Muratori M, Steinberg D, Vimmerstedt L,
   Jones R, Haley B, Nelson B, Murphy C and Sun Y 2020 Electrification {Futures}
@@ -139,9 +204,75 @@ Mai T, Jadun P, Logan J, McMillan C, Muratori M, Steinberg D, Vimmerstedt L,
   Laboratory, https://data.nlr.gov/submissions/126
   \urlprefix\url{https://data.nlr.gov/submissions/126}
 
-\bibitem{eia_preliminary_2026}
-{EIA} 2026 Preliminary {Monthly} {Electric} {Generator} {Inventory} (based on
-  {Form} {EIA}-{860M} as a supplement to {Form} {EIA}-860)
-  \urlprefix\url{https://www.eia.gov/electricity/data/eia860m/}
+\bibitem{schivley_process_2025}
+Schivley G, Barone A, Blackhurst M, Hidalgo-Gonzalez P, Jenkins J, Lugovoy O,
+  Luo Q, Roberts M~J, Zheng R, Wade C and Fripp M 2025 {\em Environmental
+  Research: Energy\/} {\bf 2} 045006 ISSN 2753-3751
+  \urlprefix\url{https://doi.org/10.1088/2753-3751/ade548}
+
+\bibitem{us_epa_emissions_2025}
+{US EPA} 2025 Emissions \& {Generation} {Resource} {Integrated} {Database}
+  ({eGRID}), {eGRID2023} {Revision} 2 released 12 June 2025
+  \urlprefix\url{https://www.epa.gov/egrid/detailed-data}
+
+\bibitem{us_epa_clean_2026-1}
+{US EPA} 2026 Clean {Air} {Markets} {Program} {Data} ({CAMPD}): annual unit
+  emissions, 1995–2025 \urlprefix\url{https://campd.epa.gov/data}
+
+\bibitem{us_epa_2023_2026}
+{US EPA} 2026 2023 {National} {Emissions} {Inventory} ({NEI}) data, facility
+  process files dated 21 July 2026
+  \urlprefix\url{https://www.epa.gov/air-emissions-inventories/2023-air-emissions-data}
+
+\bibitem{macknick_review_2011}
+Macknick J, Newmark R, Heath G and Hallett K~C 2011 A {Review} of {Operational}
+  {Water} {Consumption} and {Withdrawal} {Factors} for {Electricity}
+  {Generating} {Technologies} Tech. Rep. NREL/TP-6A20-50900 National Renewable
+  Energy Laboratory Golden, CO
+  \urlprefix\url{https://www.osti.gov/biblio/1009674}
+
+\bibitem{schroeder_geothermal_2014}
+Schroeder J~N, Harto C~B, Horner R~M and Clark C~E 2014 Geothermal {Water}
+  {Use}: {Life} {Cycle} {Water} {Consumption}, {Water} {Resource} {Assessment},
+  and {Water} {Policy} {Framework} Tech. Rep. ANL/EVS-14/2 Argonne National
+  Laboratory Argonne, IL
+  \urlprefix\url{https://gdr.openei.org/files/420/ANL-EVS-14-2.pdf}
+
+\bibitem{harding_geothermal_2026}
+Harding J, Becker K, Mitchell L, Bodine J and Hotaling S 2026 Geothermal
+  {Energy} in {Utah}: {A} {Safe} {Technology} {With} {Limited} {Environmental}
+  {Impacts} published by Utah State University Extension
+  \urlprefix\url{https://extension.usu.edu/climate/research/geothermal-energy-in-utah-a-safe-technology-with-limited-environmental-impacts}
+
+\bibitem{gei_consultants_inc_iid_2012}
+{GEI Consultants, Inc} 2012 {IID} {Power} {Plant} {Water} {Use} {Evaluation}
+  Appendix {L}, {Imperial} {Integrated} {Regional} {Water} {Management} {Plan}
+  Imperial Irrigation District
+  \urlprefix\url{https://imperialirwmp.org/wp-content/uploads/2013/07/Appendix-L-Imperial-Irrigation-District-Power-Plant-Water-Use-Eval_20121016_Proof1.pdf}
+
+\bibitem{gupta_quantifying_2024}
+Gupta S and Busse M~M 2024 {\em Geothermal Rising Conference Transactions\/}
+  {\bf 48} 2324
+  \urlprefix\url{https://publications.mygeoenergynow.org/grc/1035063.pdf}
+
+\bibitem{harto_geothermal_2013}
+Harto C, Schroeder J, Martino L, Horner R and Clark C 2013 Geothermal {Energy}:
+  {The} {Energy}-{Water} {Nexus} {\em Proceedings, 38th {Workshop} on
+  {Geothermal} {Reservoir} {Engineering}\/} (Stanford, CA: Stanford University)
+  report SGP-TR-198
+  \urlprefix\url{https://pangea.stanford.edu/ERE/pdf/IGAstandard/SGW/2013/Harto.pdf}
+
+\bibitem{us_eia_annual_2026-1}
+{US EIA} 2026 Annual {Electric} {Generator} {Report}, {Form} {EIA}-860 detailed
+  data, 2025 final data released 10 September 2026
+  \urlprefix\url{https://www.eia.gov/electricity/data/eia860/}
+
+\bibitem{galanter_thermoelectric-power_2023}
+Galanter A~E, Gorman~Sanisaca L~E, Skinner K~D, Harris M~A, Diehl T~H,
+  Chamberlin C~A, McCarthy B~A, Halper A~S, Niswonger R, Stewart J~S, Markstrom
+  S~L, Embry I~A and Worland S~C 2023 Thermoelectric-power water use reanalysis
+  for the 2008-2020 period by power plant, month, and year for the conterminous
+  {United} {States} data release, U.S. Geological Survey
+  \urlprefix\url{https://doi.org/10.5066/P9ZE2FVM}
 
 \end{thebibliography}

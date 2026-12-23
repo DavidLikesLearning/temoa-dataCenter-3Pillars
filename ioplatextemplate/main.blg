@@ -4,48 +4,44 @@ The top-level auxiliary file: main.aux
 The style file: iopart-num.bst
 Database file #1: temoaDataCenterThreePillars.bib
 Reallocated wiz_functions (elt_size=4) to 6000 items from 3000.
-Warning--empty year in baker_ai-driven_nodate
-Warning--empty journal in baker_ai-driven_nodate
-Warning--empty journal in zeyen_temporal_2024
-You've used 26 entries,
+You've used 48 entries,
             3033 wiz_defined-function locations,
-            761 strings with 11838 characters,
-and the built_in function-call counts, 25411 in all, are:
-= -- 3013
-> -- 420
-< -- 1
-+ -- 171
-- -- 142
-* -- 1822
-:= -- 2560
+            893 strings with 18855 characters,
+and the built_in function-call counts, 46596 in all, are:
+= -- 5532
+> -- 749
+< -- 3
++ -- 309
+- -- 251
+* -- 3347
+:= -- 4685
 add.period$ -- 0
-call.type$ -- 26
-change.case$ -- 22
+call.type$ -- 48
+change.case$ -- 53
 chr.to.int$ -- 0
-cite$ -- 29
-duplicate$ -- 2310
-empty$ -- 2422
-format.name$ -- 139
-if$ -- 5960
+cite$ -- 48
+duplicate$ -- 4290
+empty$ -- 4442
+format.name$ -- 251
+if$ -- 10938
 int.to.chr$ -- 0
-int.to.str$ -- 26
-missing$ -- 262
-newline$ -- 88
-num.names$ -- 23
-pop$ -- 544
+int.to.str$ -- 48
+missing$ -- 505
+newline$ -- 154
+num.names$ -- 45
+pop$ -- 995
 preamble$ -- 1
 purify$ -- 0
 quote$ -- 0
-skip$ -- 210
+skip$ -- 349
 stack$ -- 0
-substring$ -- 4184
-swap$ -- 546
-text.length$ -- 1
+substring$ -- 7581
+swap$ -- 1062
+text.length$ -- 3
 text.prefix$ -- 0
 top$ -- 0
 type$ -- 0
-warning$ -- 3
-while$ -- 237
-width$ -- 28
-write$ -- 221
-(There were 3 warnings)
+warning$ -- 0
+while$ -- 423
+width$ -- 50
+write$ -- 434
